@@ -1,0 +1,885 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Checklist ENEM 2027 · Modelo 11 Preto e dourado</title>
+<meta name="claude:search" content="Checklist interativo de estudos para o ENEM 2027 com 10 matérias, 5 etapas por conteúdo (teoria, resumo, exercícios, revisão de 7 e 30 dias) e exigência de 90% de acerto nas revisões, com slides de aula gerados pelo Claude para cada conteúdo, que podem ser baixados em PowerPoint, e um simulado (personalizado ou geral de 45, 60 ou 90 questões) com questões inéditas no estilo ENEM e avaliação de desempenho por nível, além de uma aba de redação com correção pelas 5 competências do ENEM, progresso em anéis coloridos e links para videoaulas gratuitas no YouTube. Parecido com um planner ou tracker de estudos. Design: luxo em preto e dourado, títulos serifados e barra de abas fina embaixo. Inclui aba de progresso com gráficos de evolução das notas de redação e dos simulados por data, metas, agenda de datas e exportação. Aba de perfil com foto, moldura, distintivos, pontos (XP) e níveis com emblemas.">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ENEM 2027"><meta name="theme-color" content="#0a0908"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f5fb;--card:#fff;--tx:#161a26;--mut:#687086;--bd:#e4e7f0;--ok:#16a34a;--st:#f59e0b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f16;--card:#171a24;--tx:#eef0f7;--mut:#9aa2b5;--bd:#292e3d;--ok:#4ade80;--st:#fbbf24}}
+:root[data-theme="dark"]{--bg:#0d0f16;--card:#171a24;--tx:#eef0f7;--mut:#9aa2b5;--bd:#292e3d;--ok:#4ade80;--st:#fbbf24}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:14px 14px 40px}
+.hero{display:flex;gap:16px;align-items:center;padding:18px;border-radius:24px;color:#fff;background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#db2777);box-shadow:0 10px 30px rgba(79,70,229,.3)}
+.hr{position:relative;flex:0 0 auto;width:112px;height:112px}
+.hr svg{display:block}.hr circle:last-child{transition:stroke-dasharray .5s}
+.hr b{position:absolute;inset:0;display:grid;place-items:center;font-size:26px}
+.hi h1{margin:0 0 2px;font-size:21px}.hi p{margin:0 0 10px;font-size:13px;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:rgba(255,255,255,.2);border-radius:99px;padding:4px 10px;font-size:12px}
+.sg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+.tl{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:16px;padding:8px 2px 7px;cursor:pointer;font:inherit;text-align:center}
+.tl.on{border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
+.rg{position:relative;width:46px;height:46px;margin:0 auto 3px}
+.rg svg{position:absolute;inset:0}.rg span{position:absolute;inset:0;display:grid;place-items:center;font-size:20px}
+.tl small{display:block;font-size:10.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl b{font-size:11px}
+.sh{border-radius:18px;padding:14px;margin-bottom:12px;background:var(--card);border:1px solid var(--bd);border-top:5px solid var(--c)}
+.sh h2{margin:0;font-size:19px}.sh p{margin:2px 0 8px;font-size:13px;color:var(--mut)}
+.lb{font-size:12px;color:var(--mut);margin:8px 0 5px}
+.lk{display:flex;flex-wrap:wrap;gap:6px}
+.lk a{display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:var(--tx);border:1px solid var(--bd);background:var(--bg);border-radius:99px;padding:6px 11px;font-size:13px}
+.lk a.pr{background:var(--c);border-color:var(--c);color:#fff;font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.tools input{flex:1 1 150px;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.seg{display:flex;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.seg button,.btn{border:0;background:var(--card);color:var(--tx);padding:10px 11px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:#4f46e5;color:#fff}
+.btn{border:1px solid var(--bd);border-radius:12px}
+.it{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--c);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.it.done{border-color:var(--ok);border-left-color:var(--ok)}
+.hd{display:flex;align-items:center;gap:10px;padding:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.chk{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:2px solid var(--bd);display:grid;place-items:center;color:#fff;font-weight:700}
+.it.done .chk{background:var(--ok);border-color:var(--ok)}
+.mid{flex:1;min-width:0}
+.nm{font-weight:600}.it.done .nm{color:var(--mut)}
+.pg{display:flex;gap:3px;margin-top:7px}.pg i{flex:1;height:5px;border-radius:3px;background:var(--bd)}.pg i.on{background:var(--c)}
+.it.done .pg i.on{background:var(--ok)}
+.bd{font-size:12px;color:var(--mut)}
+.star{border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--bd);padding:2px 4px}.star.on{color:var(--st)}
+.cv{color:var(--mut);font-size:12px;transition:transform .2s}.it.open .cv{transform:rotate(90deg)}
+.xp{padding:0 12px 12px}
+.stp{display:flex;align-items:center;gap:10px;padding:10px 12px;margin-top:8px;border:1px solid var(--bd);border-radius:14px;cursor:pointer}
+.stp.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card))}
+.stp .ic{font-size:22px}.stp div{flex:1}.stp b{display:block;font-size:14.5px}.stp small{color:var(--mut);font-size:12px}
+.stp .sc{width:24px;height:24px;border-radius:50%;border:2px solid var(--bd);display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700}
+.stp.on .sc{background:var(--c);border-color:var(--c)}
+.stp.g{display:block;cursor:default}.stp .top{display:flex;align-items:center;gap:10px}
+.scr{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.scr label{display:flex;align-items:center;gap:6px}
+.scr input{width:64px;padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;text-align:center}
+.hint{margin-top:8px;font-size:12.5px;color:var(--mut)}
+.pb{display:inline-flex;align-items:center;gap:4px;color:var(--tx);border:1px solid var(--c);background:var(--bg);border-radius:99px;padding:6px 11px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.ap{margin-top:10px;border:1px solid var(--bd);border-radius:14px;background:var(--bg);padding:12px}
+.ab{font-size:14.5px;line-height:1.55}.ab h3{margin:14px 0 4px;font-size:15px;color:var(--c)}.ab h3:first-child{margin-top:0}
+.ab p{margin:4px 0}.ab ul{margin:4px 0;padding-left:20px}.ab li{margin:3px 0}
+.apb{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.apb .btn{padding:8px 11px;font-size:13px}
+.mut{color:var(--mut);font-size:12.5px}
+.sd{background:var(--card);border:1px solid var(--bd);border-top:4px solid var(--c);border-radius:12px;padding:14px;min-height:190px}
+.sd h3{font-size:17px;margin:0 0 8px;color:var(--c)}.sd li{font-size:15px}
+.sn{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:10px;font-size:13px;color:var(--mut)}.sn .btn{padding:8px 16px}
+.nav{display:flex;gap:8px;margin-bottom:12px}
+.nav button{flex:1;padding:12px;border-radius:14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-weight:700;cursor:pointer}
+.nav button.on{background:#4f46e5;border-color:#4f46e5;color:#fff}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;margin-bottom:12px}
+.card h2{margin:0 0 4px;font-size:20px}
+.chip{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:99px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer;margin:0 6px 6px 0}
+.chip.on{background:var(--c,#4f46e5);border-color:var(--c,#4f46e5);color:#fff}
+.go{width:100%;padding:14px;border:0;border-radius:14px;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-top:14px}.go:disabled{opacity:.5;cursor:default}
+.qs{white-space:pre-wrap;font-size:15.5px;line-height:1.55;margin:10px 0}
+.alt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;padding:12px;margin-top:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:14px;font:inherit;font-size:15px;cursor:pointer}
+.alt b{flex:0 0 auto;width:26px;height:26px;border-radius:50%;border:2px solid var(--bd);display:grid;place-items:center;font-size:13px}
+.alt.on{border-color:#4f46e5;background:color-mix(in srgb,#4f46e5 12%,var(--card))}.alt.on b{background:#4f46e5;border-color:#4f46e5;color:#fff}
+.alt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}.alt.bad{border-color:#ef4444;background:color-mix(in srgb,#ef4444 12%,var(--card))}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.dots i{width:14px;height:6px;border-radius:3px;background:var(--bd)}.dots i.a{background:#4f46e5}.dots i.c{outline:2px solid var(--tx)}
+.qn{display:flex;justify-content:space-between;gap:8px;margin-top:14px}.qn .btn{flex:1}
+.mb{height:8px;background:var(--bd);border-radius:5px;margin:4px 0 10px}.mb i{display:block;height:100%;border-radius:5px;background:var(--c)}
+details{border:1px solid var(--bd);border-radius:12px;padding:10px;margin-top:8px}summary{cursor:pointer;font-weight:600;font-size:14px}
+.big{font-size:44px;font-weight:800;text-align:center;margin:6px 0}
+.dots button{width:24px;height:24px;border-radius:7px;border:1px solid var(--bd);background:var(--card);color:var(--mut);font-size:11px;cursor:pointer;padding:0}
+.dots button.a{background:#4f46e5;border-color:#4f46e5;color:#fff}.dots button.c{outline:2px solid var(--tx)}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;color:#fff;font-size:13px;font-weight:700}
+.rw{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-top:1px dashed var(--bd);font-size:14px}.rw span:last-child{margin-left:auto;white-space:nowrap}
+.ta,.inp{width:100%;padding:12px;border-radius:14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;font-size:16px;line-height:1.6}
+.ta{min-height:320px;resize:vertical}
+.tr{padding:8px 0;border-top:1px dashed var(--bd);font-size:14px}.tr i{color:var(--mut)}
+.nav button{font-size:14px;padding:12px 4px}
+.empty{text-align:center;color:var(--mut);padding:26px}
+.foot{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.src{font-size:12px;color:var(--mut);line-height:1.5}.src a{color:inherit}
+@media(max-width:420px){.hero{flex-direction:column;text-align:center}.chips{justify-content:center}}
+
+/* ===== Modelo 11: Preto e dourado ===== */
+:root,:root[data-theme="light"],:root[data-theme="dark"]{color-scheme:dark;--bg:#0a0908;--card:#141210;--tx:#f3ead7;--mut:#a89a7e;--bd:#3a3018;--ok:#8bd17c;--st:#d4af37;--sh:0 10px 30px rgba(0,0,0,.6)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0908;--card:#141210;--tx:#f3ead7;--mut:#a89a7e;--bd:#3a3018;--ok:#8bd17c;--st:#d4af37;--sh:0 10px 30px rgba(0,0,0,.6)}}
+.tg{display:none}
+
+body{font-family:Lato,system-ui,sans-serif;background:radial-gradient(700px 360px at 100% 0,rgba(212,175,55,.12),transparent 60%),var(--bg);background-attachment:fixed}
+h1,h2,.hi h1,.sh h2,.card h2{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:-.01em}
+.card,.sh,.ap,.sd,details{border:1px solid var(--bd);border-radius:4px;box-shadow:var(--sh);background:var(--card)}
+.sh{border-top:4px solid var(--c)}
+.tl{border:1px solid var(--bd);border-radius:4px;box-shadow:var(--sh);background:var(--card)}
+.tl.on{background:color-mix(in srgb,var(--c) 24%,var(--card));border-color:var(--c);box-shadow:0 0 0 2px var(--c),var(--sh)}
+.it{border:1px solid var(--bd);border-left:4px solid var(--c);border-radius:4px;box-shadow:var(--sh);background:var(--card)}
+.it.done{border-color:var(--bd);border-left-color:var(--ok);background:color-mix(in srgb,var(--ok) 11%,var(--card))}
+.btn,.chip,.lk a,.seg,.tools input,.ta,.inp,.scr input{border:1px solid var(--bd);border-radius:3px;background:var(--card);color:var(--tx);box-shadow:none}
+.stp{border:1px solid var(--bd);border-radius:3px;background:var(--bg)}
+.stp.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,var(--card))}
+.go{border-radius:3px;background:linear-gradient(135deg,#f2d27a,#b8860b);color:#1a1306;box-shadow:none}
+.seg button{background:none;color:var(--tx)}.seg button.on{background:linear-gradient(135deg,#f2d27a,#b8860b);color:#1a1306}
+.alt{border:1px solid var(--bd);border-radius:3px;background:var(--card);box-shadow:none}
+.alt.on{border-color:#d4af37;background:color-mix(in srgb,#d4af37 15%,var(--card))}.alt.on b{background:#d4af37;border-color:#d4af37;color:#1a1306}
+.dots button{border:1px solid var(--bd);border-radius:6px;box-shadow:none;background:var(--card);color:var(--mut)}.dots button.a{background:#d4af37;border-color:#d4af37;color:#1a1306}
+.chk{border-radius:8px}.chip.on{color:#1a1306}
+.tg{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.15);color:#fff;cursor:pointer;font-size:16px}
+.hero{position:relative;color:var(--tx);background:radial-gradient(circle at 100% 0,rgba(212,175,55,.25),transparent 55%),#141210;border:1px solid #d4af37;border-radius:4px}
+.hr circle:first-child{stroke:#2e2819}#hg{stroke:#d4af37}
+.hi h1{text-transform:uppercase;letter-spacing:.12em;font-size:17px}
+.card h2::after,.sh h2::after{content:"";display:block;width:36px;height:2px;margin-top:6px;background:#d4af37}
+.chips span{background:none;border:1px solid #d4af3766;border-radius:2px;color:#e9d9a6}
+.nav{position:fixed;left:0;right:0;bottom:0;transform:none;width:auto;margin:0;gap:0;padding:2px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:20;background:#0a0908;border-top:1px solid #d4af37;border-radius:0}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border:0;border-radius:0;background:none;color:#a89a7e;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.nav button span{font-size:19px}
+.nav button.on{background:none;color:#d4af37}
+.wrap{padding-bottom:100px}
+
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.stt{background:var(--bg);border:1px solid var(--bd);border-radius:4px;padding:10px}.stt b{display:block;font-size:24px;font-family:"Playfair Display",Georgia,serif;margin:2px 0}.stt div{font-size:12.5px}
+.ch{width:100%;height:auto;display:block;margin-top:6px}.ch text{fill:var(--mut);font-size:9px;font-family:Lato,system-ui,sans-serif}
+.rw2{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--bd);font-size:14px;flex-wrap:wrap}
+.rw2 .gr{flex:1;min-width:140px}.rw2 .x,.x{background:none;border:0;color:#ef4444;cursor:pointer;font-size:17px;padding:2px 6px}
+.fm{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.fm input,.fm select,.rw2 input[type=date]{padding:9px;border-radius:3px;border:1px solid var(--bd);background:#0f0d0b;color:var(--tx);font:inherit;font-size:14px;color-scheme:dark}
+.fm label{font-size:12.5px;color:var(--mut);display:flex;flex-direction:column;gap:3px}
+.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:700;color:#1a1306}
+
+@media(max-width:420px){.nav button{font-size:10px;letter-spacing:.04em}}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);max-width:92%;background:#141210;border:1px solid var(--st);color:var(--tx);padding:12px 18px;border-radius:8px;z-index:60;box-shadow:0 8px 30px rgba(0,0,0,.6);font-weight:700;text-align:center}
+.pf{display:flex;gap:14px;align-items:center}
+.avw{position:relative;flex:0 0 auto}
+.av{width:104px;height:104px;border-radius:50%;padding:5px}
+.avi{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#0f0d0b;display:grid;place-items:center;font-size:48px}
+.avi img{width:100%;height:100%;object-fit:cover;display:block}
+.emb{position:absolute;right:-8px;bottom:-8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.pfi{min-width:0}.pfi h2{margin:0}
+.xpb{height:10px;border-radius:99px;background:var(--bd);overflow:hidden;margin:6px 0 4px}.xpb i{display:block;height:100%;background:linear-gradient(90deg,var(--st),#fff6d0);border-radius:99px}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.bd1{background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:8px 2px;text-align:center;cursor:pointer;font:inherit;color:var(--tx)}
+.bd1 .e{font-size:28px;display:block}.bd1 small{display:block;font-size:10.5px;color:var(--mut);line-height:1.2;margin-top:2px}
+.bd1.lk2{filter:grayscale(1);opacity:.45;cursor:default}.bd1.sel{border-color:var(--st);box-shadow:0 0 0 1px var(--st) inset}
+.lvr{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--bd)}.lvr.cur{background:color-mix(in srgb,var(--st) 10%,transparent)}
+.opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pill{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:99px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}.pill.on{border-color:var(--st);box-shadow:0 0 0 1px var(--st) inset}.pill.no{opacity:.4;cursor:default}
+.sw{width:34px;height:34px;border-radius:50%;border:2px solid var(--bd);cursor:pointer}.sw.on{border-color:#fff;box-shadow:0 0 0 2px var(--st)}
+.ff{display:flex;flex-direction:column;gap:3px;margin-top:10px;font-size:12.5px;color:var(--mut)}.ff input,.ff textarea{padding:10px;border-radius:3px;border:1px solid var(--bd);background:#0f0d0b;color:var(--tx);font:inherit;font-size:15px}
+.fbtn{display:inline-block;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:4px;padding:9px 12px;font-size:14px;cursor:pointer}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="icon-192.png">
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><button class="on" data-v="chk"><span>✅</span>Checklist</button><button data-v="sim"><span>📝</span>Simuladão</button><button data-v="red"><span>✍️</span>Redação</button><button data-v="prog"><span>📈</span>Progresso</button><button data-v="perf"><span>🏅</span>Perfil</button></div>
+<div id="vchk">
+<div class="hero"><button class="tg" id="tg" aria-label="Alternar tema claro/escuro">🌓</button><div class="hr"><svg viewBox="0 0 120 120" width="112" height="112"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="10"/><circle id="hg" cx="60" cy="60" r="52" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 327" transform="rotate(-90 60 60)"/></svg><b id="gp">0%</b></div>
+<div class="hi"><h1>Checklist ENEM 2027</h1><p id="gt"></p><div class="chips"><span id="c1"></span><span id="c2"></span><span id="c3"></span></div></div></div>
+<div class="sg" id="tabs"></div>
+<div id="sh"></div>
+<div class="tools"><input id="q" type="search" placeholder="Buscar conteúdo…"><div class="seg" id="flt"><button data-f="all" class="on">Todos</button><button data-f="todo">Pendentes</button><button data-f="done">Feitos</button><button data-f="star">⭐</button></div></div>
+<div id="list"></div>
+<div class="foot"><button class="btn" id="clrb">Limpar matéria</button></div>
+<div class="src">Os botões de aula abrem buscas no YouTube com o canal sugerido para a matéria; escolha o vídeo mais completo. Mais opções gratuitas: <a href="https://querobolsa.com.br/revista/videoaulas-gratuitas-para-o-enem-2026" target="_blank" rel="noopener">Preparadão Enem (Quero Bolsa)</a> · <a href="https://www.descomplica.com.br/enem/" target="_blank" rel="noopener">Descomplica</a>. Sugestões de canais baseadas em listas de veículos como Quero Bolsa, Showmetech e Catraca Livre.</div>
+</div>
+<div id="vsim" hidden></div>
+<div id="vred" hidden></div>
+<div id="vprog" hidden></div>
+<div id="vperf" hidden></div>
+</div>
+<script>
+var RAW=[
+["📐","Matemática","Fundamentos da Matemática|11\nRazão, Proporção e Regra de Três|6\nPorcentagem|4\nGrandezas e Medidas|4\nMatemática Financeira Básica|3\nEstatística e Análise de Dados|5\nConjuntos|4\nFundamentos da Álgebra e Equações|8\nSistemas de Equações|3\nFunção do Primeiro Grau|7\nSequências e Progressões|5\nFunção do Segundo Grau|9\nGeometria Plana|10\nTrigonometria|6\nGeometria Espacial|12\nGeometria Analítica|7\nAnálise Combinatória|7\nProbabilidade|6\nFunção Exponencial|4\nFunção Trigonométrica|3\nFunção Logarítmica|5\nMatemática Financeira Avançada|4\nMatrizes|0"],
+["⚛️","Física","Energia e suas Transformações|5\nTermologia I|5\nCinemática I|5\nOndulatória I|5\nDinâmica I|8\nVetores|0\nEletrostática|6\nEletrodinâmica I|8\nPotência e Eficiência|6\nCinemática II|0\nTermologia II|0\nDinâmica II|0\nDinâmica III|8\nEstática|0\nHidrostática|0\nEletrodinâmica II|6\nMagnetismo e Eletromagnetismo|6\nÓptica|9\nOndulatória II|0\nGravitação|0\nFísica Moderna|0"],
+["🧪","Química","Propriedades da Matéria|5\nProcessos de Separação de Misturas|4\nAtomística|6\nTabela Periódica e suas Propriedades|3\nLigações Químicas, Propriedades dos Compostos e Polaridade|0\nReações Químicas|6\nQuímica Inorgânica|6\nEstequiometria|8\nRadioatividade|6\nSoluções|7\nQuímica Orgânica I|8\nTermoquímica|6\nGases|5\nPropriedades Coligativas|5\nCinética Química|6\nEquilíbrio Químico|8\nEletroquímica|6\nQuímica Orgânica II|5\nQuímica Ambiental|6\nPolímeros|5"],
+["🧬","Biologia","Fundamentos da Biologia|0\nCitologia e Moléculas da Vida|6\nMetabolismo Energético|5\nBiologia Molecular|6\nBiotecnologia|5\nEvolução, Forma e Função dos Seres Vivos|7\nEcologia|7\nImpactos e Problemas Ambientais|7\nGenética|8\nFisiologia Humana|10\nClassificação dos Seres Vivos e Taxonomia|0\nBotânica|5\nZoologia|0\nSaúde e Patologias|7\nReprodução e Embriologia|6"],
+["🏛️","História","Antiguidade|3\nIdade Média|6\nIdade Moderna|10\nExpansão Marítima|6\nBrasil Colônia|12\nBrasil Império|10\nRepública Velha|8\nEra Vargas|7\nPeríodo Democrático (1945–1964)|5\nRegime Militar|7\nRedemocratização e Nova República|0\nImperialismo|4\nPrimeira Guerra Mundial|3\nPeríodo Entre-Guerras|4\nSegunda Guerra Mundial|4\nGuerra Fria|5\nGlobalização e Mundo Contemporâneo|0\nÁfrica, Ásia e Oriente Médio|0"],
+["🌎","Geografia","Capitalismo e Sistemas Econômicos|6\nIndústria e Industrialização|7\nGlobalização|6\nUrbanização|0\nEnergia e Transportes|0\nFormação Territorial do Brasil|0\nPopulação e Demografia|0\nGeografia Agrária|6\nDesenvolvimento Humano|0\nGeopolítica e Ordem Internacional|6\nCartografia|7\nGeologia|6\nRelevo e Solos|6\nClima|0\nHidrografia|0\nBiomas|6\nMeio Ambiente e Fenômenos Climáticos|7"],
+["🤔","Filosofia","Introdução à Filosofia|3\nPré-Socráticos|4\nSócrates e os Sofistas|2\nPlatão|5\nAristóteles|5\nFilosofia Helenística|4\nFilosofia Medieval (Patrística e Escolástica)|3\nFilosofia do Renascimento|3\nRacionalismo e Empirismo|3\nContratualistas (Filosofia Política Moderna)|5\nKant|5\nHegel e Positivismo|0\nMarx|0\nNietzsche|4\nExistencialismo|6\nEscola de Frankfurt|0\nFilosofia Contemporânea|5"],
+["👥","Sociologia","Introdução à Sociologia|0\nÉmile Durkheim|0\nMax Weber|0\nKarl Marx|0\nCultura e Identidade|0\nSocialização e Instituições Sociais|0\nEstratificação e Desigualdade Social|0\nTrabalho e Sociedade|0\nPoder, Estado e Democracia|0\nMovimentos Sociais e Cidadania|0\nSociologia Brasileira|0\nSociologia Contemporânea|0\nTemas Contemporâneos|0"],
+["📖","Linguagens","Funções da Linguagem|7\nVariação Linguística|6\nLinguagem Verbal e Não Verbal|4\nTipologia Textual|5\nGêneros Textuais|5\nProgressão Temática e Organização Textual|3\nMecanismos de Coesão e Coerência|4\nIntertextualidade|3\nSemântica e Construção de Sentido|5\nFiguras de Linguagem|4\nTexto Poético, Expressividade e Lirismo|4\nCampanhas Publicitárias, Anúncios e Influência|0\nCrítica Social, Cultural e Artística|0\nPatrimônio Cultural e Memória|0\nLiteratura|13"],
+["✍️","Redação","Princípios Gerais da Redação ENEM|0\nProcedimentos Pré-Textuais|6\nIntrodução Perfeita|0\nDesenvolvimento Perfeito|10\nConclusão Perfeita|15\nRepertórios Socioculturais|5\nProcessos Pós-Textuais|0\nDomínio da Norma Culta (Competência 1)|7"]
+];
+var S=RAW.map(function(r,i){return{ic:r[0],nm:r[1],it:r[2].split("\n").map(function(l,j){var p=l.split("|");return{id:i+"-"+j,n:p[0],a:+p[1]}})}});
+var COL=["#4f46e5","#0ea5e9","#10b981","#65a30d","#f59e0b","#ef4444","#a855f7","#ec4899","#14b8a6","#f97316"];
+var SH=["Mat","Fís","Quím","Bio","Hist","Geo","Fil","Soc","Ling","Red"];
+var CH=[["Ferretto Matemática","Khan Academy Brasil","Descomplica"],["Professor Boaro","Me Salva","Descomplica"],["Me Salva","Biologia com Samuel Cunha","Descomplica"],["Biologia com Samuel Cunha","Descomplica","Me Salva"],["Se Liga Nessa História","Nostalgia","Descomplica"],["Professor Ricardo Marcílio","Descomplica","Brasil Escola"],["Descomplica","Brasil Escola","QG do Enem"],["Descomplica","Brasil Escola","QG do Enem"],["Descomplica","Brasil Escola","QG do Enem"],["Descomplica","Brasil Escola","QG do Enem"]];
+var STEPS=[["📖","Teoria completa","Assistir às aulas e estudar o material"],["📝","Resumo do conteúdo","Resumo ou mapa mental com suas palavras"],["🎯","Exercícios resolvidos e entendidos com excelência","Questões do ENEM, entendendo cada erro"],["🔁","Revisão 7 dias","Refazer o resumo e as questões erradas"],["🗓️","Revisão 30 dias","Revisão final para fixar de vez"]];
+function yt(q){return "https://www.youtube.com/results?search_query="+encodeURIComponent(q)}
+var K="enem2027",st={sub:{},star:{},done:{}},cur=0,flt="all",open={};
+try{var s0=localStorage.getItem(K);if(s0)st=JSON.parse(s0)}catch(e){}
+st.sub=st.sub||{};st.star=st.star||{};st.sc=st.sc||{};
+if(st.done){for(var k in st.done){st.sub[k]=31}st.done={}}
+function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function n(id){var b=st.sub[id]||0,c=0;for(var i=0;i<5;i++)if(b>>i&1)c++;return c}
+function cnt(s){var d=0;s.it.forEach(function(x){if(n(x.id)==5)d++});return d}
+function stp(s){var d=0;s.it.forEach(function(x){d+=n(x.id)});return d}
+function ring(pct,c){var L=119.4;return '<svg viewBox="0 0 44 44" width="46" height="46"><circle cx="22" cy="22" r="19" fill="none" stroke="var(--bd)" stroke-width="4"/><circle cx="22" cy="22" r="19" fill="none" stroke="'+c+'" stroke-width="4" stroke-linecap="round" stroke-dasharray="'+(L*pct/100).toFixed(1)+' '+L+'" transform="rotate(-90 22 22)"/></svg>'}
+var APK="enem2027sl",ap={},apOpen={},apBusy={},apTmp={},apCtl={},apMsg={},apIdx={},SMP=null,DL=null;
+try{var a0=localStorage.getItem(APK);if(a0)ap=JSON.parse(a0)}catch(e){}
+function saveAp(){try{localStorage.setItem(APK,JSON.stringify(ap))}catch(e){}}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function md(s){
+  var out=[],ul=false;
+  function inl(x){return esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+  s.split("\n").forEach(function(l){
+    var m=l.match(/^\s*[-*\u2022]\s+(.*)/);
+    if(m){if(!ul){out.push("<ul>");ul=true}out.push("<li>"+inl(m[1])+"</li>");return}
+    if(ul){out.push("</ul>");ul=false}
+    m=l.match(/^#{1,4}\s+(.*)/);
+    if(m){out.push("<h3>"+inl(m[1])+"</h3>");return}
+    if(l.trim())out.push("<p>"+inl(l)+"</p>")});
+  if(ul)out.push("</ul>");return out.join("")}
+function slides(tx){return (tx||"").split(/\n\s*-{3,}\s*\n/).map(function(s){return s.trim()}).filter(Boolean)}
+function slideHtml(id,tx,busy){
+  var sl=slides(tx);
+  if(!sl.length)return busy?'<p class="mut">⏳ Montando os slides… leva alguns segundos.</p>':'';
+  var i=busy?sl.length-1:Math.min(apIdx[id]||0,sl.length-1),d='data-id="'+id+'"';
+  var nav=busy?'<div class="sn">Slide '+(i+1)+' · gerando…</div>':'<div class="sn"><button class="btn" data-ap="prev" '+d+'>◀</button><span>'+(i+1)+' / '+sl.length+'</span><button class="btn" data-ap="next" '+d+'>▶</button></div>';
+  return '<div class="sd">'+md(sl[i])+'</div>'+nav;
+}
+function findItem(id){var q=id.split("-");return{s:S[+q[0]],x:S[+q[0]].it[+q[1]]}}
+function apHtml(x){
+  var id=x.id,busy=apBusy[id],tx=busy?apTmp[id]:ap[id],d='data-id="'+id+'"';
+  var body=slideHtml(id,tx,busy);
+  if(apMsg[id])body+='<p class="mut">'+esc(apMsg[id])+'</p>';
+  if(tx&&!busy)body+='<p class="mut">Gerado por IA: confira datas, fórmulas e nomes com o seu material.</p>';
+  var bt=busy?'<button class="btn" data-ap="stop" '+d+'>⏹ Parar</button>':
+    (SMP?'<button class="btn" data-ap="gen" '+d+'>'+(ap[id]?'🔄 Gerar de novo':'✨ Gerar slides')+'</button>':'')+(ap[id]&&DL&&window.PptxGenJS?'<button class="btn" data-ap="pptx" '+d+'>📊 Baixar PowerPoint (.pptx)</button>':'')+(ap[id]&&DL?'<button class="btn" data-ap="dl" '+d+'>⬇️ Texto (.md)</button>':'')+'<button class="btn" data-ap="close" '+d+'>Fechar</button>';
+  return '<div class="ap" id="ap-'+id+'"><div class="ab">'+body+'</div><div class="apb">'+bt+'</div></div>';
+}
+function gen(id,force){
+  var f=findItem(id),x=f.x,s=f.s;
+  if(!SMP)return;
+  var ctl=new AbortController();apCtl[id]=ctl;apBusy[id]=true;apTmp[id]="";apMsg[id]="";apIdx[id]=0;render();
+  var pr="Você é um professor experiente de cursinho pré-ENEM. Crie uma AULA EM SLIDES, em português do Brasil, que ENSINE o conteúdo \""+x.n+"\" (matéria: "+s.nm+"), do jeito que um professor explicaria na lousa para quem está aprendendo.\nO foco é o próprio conteúdo: definições, ideias centrais, propriedades, regras, passo a passo, fórmulas, causas e consequências, datas, autores ou exemplos concretos, conforme a matéria.\nNÃO faça slides sobre o ENEM em si, sobre o que cai na prova, agenda, apresentação do tema nem 'o que é' genérico: comece direto explicando o conteúdo.\nFormato: de 9 a 12 slides. Cada slide começa com uma linha '# Título do slide' seguida de 3 a 6 tópicos curtos, cada um iniciado por '- '. Separe os slides com uma linha contendo apenas '---'.\nInclua pelo menos 2 slides com exemplos resolvidos ou aplicados passo a passo. O último slide traz um exercício no estilo ENEM com resolução comentada.\nRegras: frases curtas; sem LaTeX e sem tabelas (fórmulas em texto simples, como Δ = b² − 4ac); **negrito** só para termos-chave; não invente fatos.";
+  SMP(pr,{modelTier:"default",cache:!force,signal:ctl.signal,onText:function(r){apTmp[id]=r.text;var el=document.querySelector("#ap-"+id+" .ab");if(el)el.innerHTML=slideHtml(id,r.text,true)}}).then(function(r){
+    ap[id]=r.text;saveAp();apMsg[id]=r.truncated?"A resposta foi cortada. Gere de novo se faltou algo.":"";
+  }).catch(function(e){
+    var c=e&&e.code;
+    apMsg[id]=c=="cancelled"?"Geração interrompida.":c=="not_granted"?"Para gerar os slides é preciso permitir o uso do Claude quando a página perguntar.":c=="rate_limited"?"Muitos pedidos seguidos. Aguarde um instante e tente de novo.":"Não foi possível gerar agora. Tente de novo em instantes.";
+  }).then(function(){apBusy[id]=false;delete apTmp[id];render()});
+}
+function slug(n){return n.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-zA-Z0-9]+/g,"-").replace(/^-|-$/g,"").toLowerCase()}
+function pptxBuild(id){
+  var f=findItem(id),x=f.x,s=f.s,col=COL[+id.split("-")[0]].replace("#","").toUpperCase();
+  var pp=new PptxGenJS();pp.layout="LAYOUT_16x9";pp.title=x.n;
+  function cl(z){return z.replace(/\*\*/g,"")}
+  var c=pp.addSlide();c.background={color:col};
+  c.addText(x.n,{x:0.6,y:1.4,w:8.8,h:1.6,fontSize:38,bold:true,color:"FFFFFF",fontFace:"Calibri",valign:"middle"});
+  c.addText(s.nm+" · Checklist ENEM 2027",{x:0.6,y:3.2,w:8.8,h:0.6,fontSize:18,color:"FFFFFF",fontFace:"Calibri"});
+  slides(ap[id]).forEach(function(sx,k){
+    var title="",items=[];
+    sx.split("\n").map(function(l){return l.trim()}).filter(Boolean).forEach(function(l){
+      var m=l.match(/^#{1,4}\s+(.*)/);if(m&&!title){title=cl(m[1]);return}
+      var b=l.match(/^[-*\u2022]\s+(.*)/);items.push({t:cl(b?b[1]:l),b:!!b})});
+    var sl=pp.addSlide();sl.background={color:"FFFFFF"};
+    sl.addShape(pp.ShapeType.rect,{x:0,y:0,w:0.22,h:5.625,fill:{color:col},line:{color:col}});
+    sl.addText(title||x.n,{x:0.55,y:0.3,w:8.9,h:0.9,fontSize:28,bold:true,color:col,fontFace:"Calibri",valign:"middle"});
+    var len=items.reduce(function(a,i){return a+i.t.length},0),fs=len>650?14:len>480?16:len>330?18:20;
+    var runs=items.map(function(i){return{text:i.t,options:{bullet:i.b,breakLine:true,paraSpaceAfter:8}}});
+    if(runs.length)sl.addText(runs,{x:0.6,y:1.3,w:8.8,h:3.8,fontSize:fs,color:"1F2430",fontFace:"Calibri",valign:"top"});
+    sl.addText(x.n+" · "+(k+1),{x:0.6,y:5.2,w:8.8,h:0.3,fontSize:10,color:"8A91A3",fontFace:"Calibri"});
+  });
+  return pp;
+}
+function apAct(a,id){
+  if(a=="open"){apOpen[id]=!apOpen[id];render();if(apOpen[id]&&!ap[id]&&!apBusy[id])gen(id);return}
+  if(a=="close"){apOpen[id]=false;render();return}
+  if(a=="gen"){gen(id,true);return}
+  if(a=="stop"){if(apCtl[id])apCtl[id].abort();return}
+  if(a=="prev"||a=="next"){var n2=slides(ap[id]).length,i=(apIdx[id]||0)+(a=="next"?1:-1);apIdx[id]=Math.max(0,Math.min(n2-1,i));render();return}
+  if(a=="dl"&&DL&&ap[id]){var f=findItem(id);
+    DL.save({filename:"slides-"+slug(f.x.n)+".md",data:ap[id]+"\n"}).catch(function(){});return}
+  if(a=="pptx"&&DL&&ap[id]&&window.PptxGenJS){var f2=findItem(id);
+    try{pptxBuild(id).write({outputType:"arraybuffer"}).then(function(buf){return DL.save({filename:"aula-"+slug(f2.x.n)+".pptx",data:buf})}).catch(function(e){if(e&&e.code=="declined")return;apMsg[id]="Não foi possível salvar o arquivo agora.";render()})}
+    catch(e2){apMsg[id]="Não foi possível montar o PowerPoint agora.";render()}}
+}
+function stepHtml(x,t,i,b){
+  var on=b>>i&1,top='<span class="ic">'+t[0]+'</span><div><b>'+t[1]+'</b><small>'+t[2]+'</small></div><span class="sc">'+(on?'✓':'')+'</span>';
+  if(i<3)return '<div class="stp'+(on?' on':'')+'" data-id="'+x.id+'" data-i="'+i+'">'+top+'</div>';
+  var v=st.sc[x.id+":"+i]||{a:"",t:""},a=v.a,tt=v.t,h;
+  if(!tt)h=on?'Concluída antes do registro de notas. Registre o resultado para atualizar.':'Registre seu resultado: nas revisões é preciso acertar pelo menos 90% para concluir esta etapa.';
+  else{var pc=Math.round(a/tt*100);h=a*10>=tt*9?'✅ '+pc+'% de acerto. Etapa concluída!':'❌ '+pc+'%. Precisa de '+Math.ceil(tt*9/10)+' acertos em '+tt+'. Revise os erros e refaça.'}
+  return '<div class="stp g'+(on?' on':'')+'" data-id="'+x.id+'" data-i="'+i+'"><div class="top">'+top+'</div><div class="scr"><label>Acertos <input type="number" inputmode="numeric" min="0" data-id="'+x.id+'" data-i="'+i+'" data-k="a" value="'+a+'"></label><span>de</span><label><input type="number" inputmode="numeric" min="0" data-id="'+x.id+'" data-i="'+i+'" data-k="t" value="'+tt+'"> questões</label></div><div class="hint">'+h+'</div></div>';
+}
+function render(){
+  var T=0,D=0,SD=0,SP=0;
+  S.forEach(function(s){T+=s.it.length;D+=cnt(s);SD+=stp(s);s.it.forEach(function(x){if(st.star[x.id]&&n(x.id)<5)SP++})});
+  var p=Math.round(SD/(T*5)*100);
+  $("gp").textContent=p+"%";$("hg").setAttribute("stroke-dasharray",(326.7*p/100).toFixed(1)+" 327");
+  $("gt").textContent=(typeof perfil!="undefined"&&perfil.lema)||"Constância vence a pressa: um passo por dia.";
+  $("c1").textContent="✅ "+D+"/"+T+" conteúdos";$("c2").textContent="🪜 "+SD+"/"+(T*5)+" etapas";$("c3").textContent="⭐ "+SP+" prioridades";
+  $("tabs").innerHTML=S.map(function(s,i){var pc=Math.round(stp(s)/(s.it.length*5)*100);return '<button class="tl'+(i==cur?' on':'')+'" style="--c:'+COL[i]+'" data-i="'+i+'"><div class="rg">'+ring(pc,COL[i])+'<span>'+s.ic+'</span></div><b>'+pc+'%</b><small>'+SH[i]+'</small></button>'}).join("");
+  var s=S[cur],c=COL[cur],ch=CH[cur];
+  $("sh").innerHTML='<div class="sh" style="--c:'+c+'"><h2>'+s.ic+" "+s.nm+'</h2><p>'+cnt(s)+" de "+s.it.length+" conteúdos completos</p><div class=\"lb\">Onde estudar (aulas gratuitas no YouTube)</div><div class=\"lk\">"+ch.map(function(x,i){return '<a'+(i?'':' class="pr"')+' href="'+yt(x+" "+s.nm+" ENEM")+'" target="_blank" rel="noopener">▶ '+x+'</a>'}).join("")+'</div></div>';
+  var q=$("q").value.trim().toLowerCase();
+  var h=s.it.filter(function(x){
+    if(q&&x.n.toLowerCase().indexOf(q)<0)return false;
+    var k=n(x.id);
+    if(flt=="todo")return k<5;if(flt=="done")return k==5;if(flt=="star")return !!st.star[x.id];return true}).map(function(x){
+    var k=n(x.id),b=st.sub[x.id]||0,o=open[x.id],pg="";
+    for(var i=0;i<5;i++)pg+='<i'+((b>>i&1)?' class="on"':'')+'></i>';
+    var xp="";
+    if(o){
+      xp='<div class="xp"><div class="lk"><a class="pr" style="background:'+c+';border-color:'+c+'" href="'+yt(ch[0]+" "+x.n+" ENEM")+'" target="_blank" rel="noopener">▶ Assistir aula</a><a href="'+yt(x.n+" aula completa ENEM")+'" target="_blank" rel="noopener">🔎 Outras aulas</a><a href="'+yt(x.n+" questões ENEM resolvidas")+'" target="_blank" rel="noopener">🎯 Questões resolvidas</a>'+(SMP||ap[x.id]?'<button class="pb" data-ap="open" data-id="'+x.id+'">🎞️ Slides da aula</button>':'')+'</div>'+(apOpen[x.id]?apHtml(x):'')+
+      STEPS.map(function(t,i){return stepHtml(x,t,i,b)}).join("")+'</div>';
+    }
+    return '<div class="it'+(k==5?' done':'')+(o?' open':'')+'" style="--c:'+c+'"><div class="hd" data-id="'+x.id+'"><span class="chk" data-all="'+x.id+'">'+(k==5?'✓':'')+'</span><div class="mid"><div class="nm">'+x.n+'</div><div class="pg">'+pg+'</div></div><span class="bd">'+k+'/5</span><button class="star'+(st.star[x.id]?' on':'')+'" data-s="'+x.id+'" aria-label="Prioridade">★</button><span class="cv">▶</span></div>'+xp+'</div>'}).join("");
+  $("list").innerHTML=h||'<div class="empty">Nada por aqui 🎉</div>';
+}
+$("tabs").onclick=function(e){var b=e.target.closest(".tl");if(b){cur=+b.dataset.i;render()}};
+$("list").onclick=function(e){
+  if(e.target.closest("a"))return;
+  var pb=e.target.closest("[data-ap]");
+  if(pb){apAct(pb.dataset.ap,pb.dataset.id);return}
+  var s=e.target.closest(".star");
+  if(s){var k=s.dataset.s;st.star[k]?delete st.star[k]:st.star[k]=1;save();render();return}
+  if(e.target.closest("input,label"))return;
+  var r=e.target.closest(".stp");
+  if(r&&r.classList.contains("g"))return;
+  if(r){var i2=r.dataset.id;st.sub[i2]=(st.sub[i2]||0)^(1<<+r.dataset.i);save();render();return}
+  var h=e.target.closest(".hd");
+  if(h){var i3=h.dataset.id;open[i3]=!open[i3];render()}
+};
+$("list").onchange=function(e){
+  var inp=e.target;if(!inp.matches||!inp.matches("input[data-k]"))return;
+  var box=inp.closest(".stp"),id=inp.dataset.id,i=+inp.dataset.i;
+  var a=parseInt(box.querySelector('[data-k="a"]').value,10),t=parseInt(box.querySelector('[data-k="t"]').value,10);
+  a=isNaN(a)?0:Math.max(0,a);t=isNaN(t)?0:Math.max(0,t);if(t>0&&a>t)a=t;
+  st.sc[id+":"+i]={a:a,t:t};
+  if(t>0&&a*10>=t*9)st.sub[id]=(st.sub[id]||0)|(1<<i);else st.sub[id]=(st.sub[id]||0)&~(1<<i);
+  save();render();
+};
+$("flt").onclick=function(e){var b=e.target.closest("button");if(!b)return;flt=b.dataset.f;[].forEach.call($("flt").children,function(x){x.classList.toggle("on",x===b)});render()};
+$("q").oninput=render;
+var armed=false;
+$("clrb").onclick=function(){
+  if(!armed){armed=true;this.textContent="Tem certeza? Toque de novo";var b=this;setTimeout(function(){armed=false;b.textContent="Limpar matéria"},3000);return}
+  armed=false;this.textContent="Limpar matéria";
+  S[cur].it.forEach(function(x){delete st.sub[x.id];for(var i=2;i<5;i++)delete st.sc[x.id+":"+i]});save();render();
+};
+var SIMK="enem2027sim",hist=[],simCtl=null,view="chk";
+var sim={phase:"setup",mode:"custom",sel:{0:1},total:10,only:false,focus:null,qs:[],ans:[],i:0,msg:"",note:"",done:0,jobs:0,got:0,warn:false,t0:0,el:0,geral:false};
+try{var h0=localStorage.getItem(SIMK);if(h0)hist=JSON.parse(h0)}catch(e){}
+function saveHist(){try{localStorage.setItem(SIMK,JSON.stringify(hist.slice(-15)))}catch(e){}}
+var AREAS=[["Tudo",[0,1,2,3,4,5,6,7,8]],["Linguagens",[8]],["Humanas",[4,5,6,7]],["Natureza",[1,2,3]],["Matemática",[0]]];
+var AREAG=[["Linguagens",[8]],["Ciências Humanas",[4,5,6,7]],["Ciências da Natureza",[1,2,3]],["Matemática",[0]]];
+var W={0:25,8:25,4:10,5:10,6:2.5,7:2.5,1:7.5,2:7.5,3:10},ORD={8:0,4:1,5:2,6:3,7:4,1:5,2:6,3:7,0:8};
+function alloc(total){var ks=[0,8,4,5,6,7,1,2,3],r={},fr=[],sum=0;ks.forEach(function(k){var e=total*W[k]/100;r[k]=Math.floor(e);sum+=r[k];fr.push([k,e-Math.floor(e)])});fr.sort(function(a,b){return b[1]-a[1]});for(var i=0;i<total-sum;i++)r[fr[i][0]]++;return r}
+function lvl(p){return p>=90?["🏆","Excelência","#16a34a"]:p>=75?["🥇","Avançado","#0ea5e9"]:p>=60?["🥈","Intermediário","#f59e0b"]:p>=40?["🥉","Em desenvolvimento","#f97316"]:["🚨","Base a construir","#ef4444"]}
+var ADV=["Você está no nível de excelência. Mantenha as revisões de 7 e 30 dias e faça um simulado por semana.","Falta pouco para a excelência. Reforce os conteúdos listados abaixo e refaça os erros.","Base boa, mas ainda há lacunas. Priorize os conteúdos críticos e refaça os exercícios até chegar a 90%.","Volte à teoria e ao resumo dos conteúdos críticos antes de fazer novos simulados.","Comece pelos conteúdos críticos, um de cada vez, com teoria completa e exercícios, e só depois volte ao simulado."];
+function norm(s){return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim()}
+function fmtT(ms){var m=Math.max(1,Math.round(ms/60000)),h=Math.floor(m/60);return h?h+"h"+("0"+(m%60)).slice(-2):m+" min"}
+function pct(a,b){return b?Math.round(a/b*100):0}
+function stats(){
+  var n=sim.qs.length,ok=0,blank=0,m={},ar={},cc={};
+  sim.qs.forEach(function(q,k){
+    var a=sim.ans[k],c=a===q.g;if(c)ok++;if(a==null)blank++;
+    m[q.si]=m[q.si]||[0,0];m[q.si][1]++;if(c)m[q.si][0]++;
+    AREAG.forEach(function(g){if(g[1].indexOf(q.si)>=0){ar[g[0]]=ar[g[0]]||[0,0];ar[g[0]][1]++;if(c)ar[g[0]][0]++}});
+    var key=q.id||(q.si+":"+norm(q.c));cc[key]=cc[key]||{si:q.si,id:q.id,n:q.c,ok:0,t:0};cc[key].t++;if(c)cc[key].ok++});
+  var list=Object.keys(cc).map(function(k){return cc[k]}).sort(function(a,b){return a.ok/a.t-b.ok/b.t||b.t-a.t});
+  return{n:n,ok:ok,blank:blank,m:m,ar:ar,list:list};
+}
+function setupHtml(){
+  var gm=sim.mode=="geral";
+  var modes='<button class="chip'+(!gm?' on':'')+'" data-sm="mode" data-v="custom">Personalizado</button><button class="chip'+(gm?' on':'')+'" data-sm="mode" data-v="geral">🎓 Simulado geral ENEM</button>';
+  var sizes=(gm?[45,60,90]:[10,20,30]).map(function(n){return '<button class="chip'+(sim.total==n?' on':'')+'" data-sm="tot" data-v="'+n+'">'+n+' questões</button>'}).join("");
+  var body;
+  if(gm){
+    var al=alloc(sim.total),ks=[8,4,5,6,7,1,2,3,0];
+    body='<p class="mut">Todas as matérias, com distribuição próxima à do ENEM (Linguagens, Humanas, Natureza e Matemática, na ordem dos dias de prova). Distribuição: '+ks.map(function(k){return S[k].nm+' '+al[k]}).join(" · ")+'. Gerar '+sim.total+' questões pode levar vários minutos: mantenha a página aberta.</p>';
+  }else{
+    var chips=S.slice(0,9).map(function(s,i){return '<button class="chip'+(sim.sel[i]?' on':'')+'" style="--c:'+COL[i]+'" data-sm="sel" data-v="'+i+'">'+s.ic+' '+s.nm+'</button>'}).join("");
+    var pre=AREAS.map(function(a,i){return '<button class="chip" data-sm="area" data-v="'+i+'">'+a[0]+'</button>'}).join("");
+    body='<div class="lb">Atalhos</div>'+pre+'<div class="lb">Matérias</div>'+chips;
+  }
+  var ns=gm?9:Object.keys(sim.sel).filter(function(k){return sim.sel[k]}).length;
+  var hs=hist.length?'<div class="lb" style="margin-top:14px">Últimos simulados</div>'+hist.slice().reverse().slice(0,5).map(function(h){var p=pct(h.a,h.t),L=lvl(p);return '<div class="mut">'+esc(h.d)+' · '+(h.g?'Geral · ':'')+h.a+'/'+h.t+' ('+p+'%) · '+L[0]+' '+L[1]+'</div>'}).join(""):'';
+  return '<div class="card"><h2>📝 Simuladão ENEM 2027</h2><p class="mut">Questões inéditas no estilo ENEM (alternativas A–E), geradas pelo Claude a partir dos conteúdos do checklist e inspiradas em temas e formatos que costumam cair. Não são questões oficiais; para as provas de verdade, use as edições anteriores no site do Inep.</p>'+
+  '<div class="lb">Modo</div>'+modes+body+'<div class="lb">Tamanho</div>'+sizes+
+  '<label class="mut" style="display:block;margin-top:8px"><input type="checkbox" id="onlyst"'+(sim.only?' checked':'')+'> Usar só conteúdos com teoria concluída (se não houver, uso todos)</label>'+
+  (sim.msg?'<p class="mut">'+esc(sim.msg)+'</p>':'')+
+  (SMP?'':'<p class="mut">O simulado é gerado pelo Claude e só funciona com o site aberto dentro do Claude.</p>')+
+  '<button class="go" data-sm="go"'+(SMP&&ns?'':' disabled')+'>▶ Gerar simulado</button>'+hs+'</div>';
+}
+function runHtml(){
+  var q=sim.qs[sim.i],n=sim.qs.length,done=sim.ans.filter(function(x){return x!=null}).length,s=S[q.si];
+  var dots=sim.qs.map(function(_,k){return '<button data-sm="jump" data-v="'+k+'" class="'+(sim.ans[k]!=null?'a ':'')+(k==sim.i?'c':'')+'">'+(k+1)+'</button>'}).join("");
+  var alts=q.alt.map(function(a,k){return '<button class="alt'+(sim.ans[sim.i]===k?' on':'')+'" data-sm="opt" data-v="'+k+'"><b>'+"ABCDE"[k]+'</b><span>'+esc(a)+'</span></button>'}).join("");
+  var last=sim.i==n-1;
+  return '<div class="card" style="--c:'+COL[q.si]+'"><div class="mut">Questão '+(sim.i+1)+' de '+n+' · '+s.ic+' '+s.nm+(q.c?' · '+esc(q.c):'')+'</div><div class="dots">'+dots+'</div><div class="qs">'+esc(q.e)+'</div>'+alts+
+  (sim.msg?'<p class="mut">'+esc(sim.msg)+'</p>':'')+
+  (sim.warn?'<p class="mut">Faltam '+(n-done)+' sem resposta. Toque em Finalizar de novo para entregar assim mesmo.</p>':'')+
+  '<div class="qn"><button class="btn" data-sm="prev"'+(sim.i?'':' disabled')+'>◀ Anterior</button>'+(last?'<button class="btn" data-sm="fin" style="background:#4f46e5;color:#fff">Finalizar ✔</button>':'<button class="btn" data-sm="next">Próxima ▶</button>')+'</div>'+
+  (last?'':'<div class="qn"><button class="btn" data-sm="fin" style="font-size:13px">Finalizar simulado</button></div>')+
+  '<div class="mut" style="text-align:center;margin-top:8px">'+done+'/'+n+' respondidas</div></div>';
+}
+function bar(p,L){return '<div class="mb"><i style="width:'+p+'%;background:'+L[2]+'"></i></div>'}
+function doneHtml(){
+  var s=stats(),p=pct(s.ok,s.n),L=lvl(p),ti=lvl(p),ix=p>=90?0:p>=75?1:p>=60?2:p>=40?3:4;
+  var meta='Em branco: '+s.blank+(sim.el?' · Tempo: '+fmtT(sim.el)+' ('+Math.round(sim.el/1000/s.n)+' s por questão)':'');
+  var ar=Object.keys(s.ar).length>1?'<div class="lb">Por área</div>'+AREAG.filter(function(g){return s.ar[g[0]]}).map(function(g){var v=s.ar[g[0]],q=pct(v[0],v[1]),l=lvl(q);return '<div><b>'+g[0]+'</b> <span class="mut">'+v[0]+'/'+v[1]+' ('+q+'%)</span> <span class="badge" style="background:'+l[2]+'">'+l[0]+' '+l[1]+'</span>'+bar(q,l)+'</div>'}).join(""):'';
+  var ms='<div class="lb">Por matéria</div>'+Object.keys(s.m).map(function(k){var v=s.m[k],q=pct(v[0],v[1]),l=lvl(q);return '<div><b>'+S[k].ic+' '+S[k].nm+'</b> <span class="mut">'+v[0]+'/'+v[1]+' ('+q+'%)</span> <span class="badge" style="background:'+l[2]+'">'+l[0]+' '+l[1]+'</span>'+bar(q,l)+'</div>'}).join("");
+  var weak=s.list.filter(function(c){return c.ok/c.t<0.9}),good=s.list.length-weak.length;
+  var wk=weak.length?weak.slice(0,12).map(function(c){var q=c.ok/c.t;return '<div class="rw"><span>'+(q<0.5?'🔴':'🟠')+'</span><span>'+esc(c.n||"Conteúdo")+' <span class="mut">· '+S[c.si].nm+'</span></span><span class="mut">'+c.ok+'/'+c.t+'</span></div>'}).join("")+(weak.length>12?'<p class="mut">+ '+(weak.length-12)+' outros conteúdos.</p>':''):'<p class="mut">Nenhum conteúdo abaixo de 90% neste simulado. 👏</p>';
+  var wid=weak.filter(function(c){return c.id}).length;
+  var wbtn=weak.length?'<div class="qn" style="flex-wrap:wrap">'+(wid?'<button class="btn" data-sm="star">⭐ Marcar '+wid+' como prioridade no checklist</button>':'')+(wid?'<button class="btn" data-sm="weak">🎯 Simulado dos pontos fracos</button>':'')+'</div>':'';
+  var wrong=sim.qs.filter(function(q,k){return sim.ans[k]!==q.g}).length;
+  var rev=sim.qs.map(function(q,k){
+    var a=sim.ans[k],c=a===q.g;
+    var al=q.alt.map(function(t2,j){return '<div class="alt'+(j===q.g?' ok':(j===a?' bad':''))+'" style="cursor:default"><b>'+"ABCDE"[j]+'</b><span>'+esc(t2)+'</span></div>'}).join("");
+    return '<details><summary>'+(c?'✅':'❌')+' Questão '+(k+1)+' · '+S[q.si].nm+(q.c?' · '+esc(q.c):'')+'</summary><div class="qs">'+esc(q.e)+'</div>'+al+'<p class="mut">Sua resposta: '+(a==null?'em branco':"ABCDE"[a])+' · Gabarito: '+"ABCDE"[q.g]+'</p><p style="font-size:14.5px">'+esc(q.x)+'</p></details>'}).join("");
+  return '<div class="card"><h2>Resultado</h2><div class="big">'+s.ok+'/'+s.n+' <span style="font-size:22px">('+p+'%)</span></div><div style="text-align:center"><span class="badge" style="background:'+L[2]+';font-size:15px">'+L[0]+' '+L[1]+'</span></div><p style="text-align:center;font-size:14.5px">'+ADV[ix]+'</p><p class="mut" style="text-align:center">'+meta+'</p>'+
+  '<p class="mut" style="text-align:center">Níveis: 🏆 90%+ · 🥇 75–89% · 🥈 60–74% · 🥉 40–59% · 🚨 abaixo de 40%. O ENEM usa TRI, então o percentual é uma referência, não a nota oficial.</p></div>'+
+  '<div class="card">'+ar+ms+'</div>'+
+  '<div class="card"><h2>Conteúdos a reforçar</h2><p class="mut">🔴 crítico (menos de 50%) · 🟠 reforçar (50–89%). '+good+' conteúdo(s) com 90% ou mais.</p>'+wk+(sim.note?'<p class="mut">'+esc(sim.note)+'</p>':'')+wbtn+'</div>'+
+  '<div class="qn"><button class="btn" data-sm="new">Novo simulado</button>'+(wrong?'<button class="btn" data-sm="wrong">Refazer os '+wrong+' que errei</button>':'')+'</div>'+
+  '<div class="lb">Revisão das questões</div>'+rev+'<p class="mut">Questões geradas por IA: se algo parecer errado, confira no seu material.</p>';
+}
+function renderSim(){
+  var h;
+  if(sim.phase=="setup")h=setupHtml();
+  else if(sim.phase=="gen")h='<div class="card"><h2>⏳ Montando seu simulado…</h2><p class="mut">Elaborando questões inéditas: '+sim.done+' de '+sim.jobs+' blocos prontos ('+sim.got+' questões até agora). Isso pode levar alguns minutos; mantenha a página aberta.</p><button class="btn" data-sm="stop">⏹ Cancelar</button></div>';
+  else if(sim.phase=="run")h=runHtml();
+  else h=doneHtml();
+  $("vsim").innerHTML=h;
+}
+function simGo(){
+  if(!SMP)return;
+  var cnt={},sel;
+  sim.geral=sim.mode=="geral"&&!sim.focus;
+  if(sim.geral){cnt=alloc(sim.total);sel=Object.keys(cnt).map(Number)}
+  else{sel=Object.keys(sim.sel).filter(function(k){return sim.sel[k]}).map(Number);if(!sel.length)return;var per=Math.max(1,Math.round(sim.total/sel.length));sel.forEach(function(k){cnt[k]=per})}
+  sel.sort(function(a,b){return a-b});
+  var maxk=sim.geral?8:5,jobs=[],pools={},off={};
+  sel.forEach(function(si){var left=cnt[si];while(left>0){var k=Math.min(maxk,left);jobs.push({si:si,k:k});left-=k}
+    var pool=S[si].it.filter(function(x){return sim.focus?sim.focus[x.id]:(!sim.only||(st.sub[x.id]&1))});
+    if(!pool.length)pool=S[si].it;pools[si]=pool.slice().sort(function(){return Math.random()-.5});off[si]=0});
+  jobs.forEach(function(j){var p=pools[j.si],c=Math.min(p.length,Math.max(4,j.k)),pk=[];for(var q=0;q<c;q++)pk.push(p[(off[j.si]+q)%p.length]);off[j.si]+=c;j.pick=pk});
+  var expected=jobs.reduce(function(a,j){return a+j.k},0);
+  sim.phase="gen";sim.msg="";sim.note="";sim.done=0;sim.got=0;sim.jobs=jobs.length;simCtl=new AbortController();renderSim();
+  var res=[],next=0;
+  function add(a,j,ji){
+    (Array.isArray(a)?a:[]).forEach(function(q){
+      if(q&&typeof q.enunciado=="string"&&Array.isArray(q.alternativas)&&q.alternativas.length==5&&Number.isInteger(q.gabarito)&&q.gabarito>=0&&q.gabarito<5){
+        var it=j.pick.filter(function(x){return norm(x.n)==norm(q.conteudo||"")})[0];
+        res.push({si:j.si,o:ji,c:it?it.n:String(q.conteudo||""),id:it?it.id:null,e:q.enunciado,alt:q.alternativas.map(String),g:q.gabarito,x:String(q.explicacao||"")})}});
+  }
+  function runJob(j,ji,att){
+    var names=j.pick.map(function(x){return x.n});
+    var pr="Você é elaborador de questões do ENEM. Crie "+j.k+" questão(ões) INÉDITA(S) de múltipla escolha, no estilo do ENEM, da matéria "+S[j.si].nm+", distribuídas entre estes conteúdos: "+names.join("; ")+".\nRegras: cada questão tem texto-base ou situação contextualizada (como no ENEM), comando claro, 5 alternativas plausíveis e UMA correta; misture níveis fácil, médio e difícil; varie a posição do gabarito; pode se inspirar em temas e formatos que já caíram, mas NÃO copie questões reais; sem figuras (descreva dados em texto); sem LaTeX (fórmulas em texto simples); conteúdo factualmente correto, sem inventar fatos, citações ou dados.\nResponda SOMENTE com JSON válido: um array de objetos com as chaves \"conteudo\" (string; repita EXATAMENTE um dos nomes de conteúdo listados acima), \"enunciado\" (string; use \\n para quebras de linha), \"alternativas\" (array de 5 strings, SEM as letras A–E), \"gabarito\" (número de 0 a 4 indicando a alternativa correta) e \"explicacao\" (string curta explicando por que a correta está certa e qual o erro comum).\nVariação: "+Math.random().toString(36).slice(2,8);
+    return SMP.json(pr,{modelTier:"default",cache:false,signal:simCtl.signal}).then(function(a){add(a,j,ji)}).catch(function(e){
+      if(e&&e.code=="cancelled")throw e;
+      if(e&&e.code=="not_granted"){sim.msg="Para gerar o simulado é preciso permitir o uso do Claude quando a página perguntar.";return}
+      if(att<1)return new Promise(function(r){setTimeout(r,3000)}).then(function(){return runJob(j,ji,att+1)});
+    });
+  }
+  function worker(){
+    if(next>=jobs.length)return Promise.resolve();
+    var ji=next++;
+    return runJob(jobs[ji],ji,0).then(function(){sim.done++;sim.got=res.length;if(sim.phase=="gen")renderSim();return worker()});
+  }
+  Promise.all([worker(),worker(),worker()]).then(function(){
+    if(sim.phase!="gen")return;
+    if(!res.length){sim.phase="setup";sim.msg=sim.msg||"Não consegui gerar as questões agora. Tente de novo em instantes."}
+    else{
+      res.sort(function(a,b){return sim.geral?(ORD[a.si]-ORD[b.si]||a.o-b.o):(a.si-b.si||a.o-b.o)});
+      sim.qs=res;sim.ans=[];sim.i=0;sim.warn=false;sim.t0=Date.now();sim.el=0;sim.phase="run";
+      sim.msg=res.length<expected?"Algumas questões não puderam ser geradas: "+res.length+" de "+expected+".":"";
+    }
+    renderSim();
+  }).catch(function(){sim.phase="setup";sim.msg="Geração cancelada.";renderSim()});
+}
+$("vsim").onclick=function(e){
+  var b=e.target.closest("[data-sm]");if(!b)return;
+  var a=b.dataset.sm,v=b.dataset.v;
+  if(a=="mode"){sim.mode=v;sim.total=v=="geral"?45:10}
+  else if(a=="sel"){sim.sel[v]=sim.sel[v]?0:1}
+  else if(a=="area"){sim.sel={};AREAS[+v][1].forEach(function(i){sim.sel[i]=1})}
+  else if(a=="tot"){sim.total=+v}
+  else if(a=="go"){sim.focus=null;simGo();return}
+  else if(a=="stop"){if(simCtl)simCtl.abort();return}
+  else if(a=="opt"){sim.ans[sim.i]=+v;sim.warn=false}
+  else if(a=="jump"){sim.i=+v}
+  else if(a=="prev"){sim.i=Math.max(0,sim.i-1)}
+  else if(a=="next"){sim.i=Math.min(sim.qs.length-1,sim.i+1)}
+  else if(a=="fin"){
+    var un=sim.qs.length-sim.ans.filter(function(x){return x!=null}).length;
+    if(un>0&&!sim.warn){sim.warn=true;renderSim();return}
+    var ok=0;sim.qs.forEach(function(q,k){if(sim.ans[k]===q.g)ok++});
+    sim.el=Date.now()-sim.t0;
+    hist.push({d:new Date().toLocaleDateString("pt-BR"),a:ok,t:sim.qs.length,g:sim.geral?1:0});saveHist();addProg("sim",{a:ok,t:sim.qs.length,g:sim.geral?1:0,m:stats().m});
+    sim.phase="done";sim.warn=false;sim.note=""}
+  else if(a=="new"){sim.phase="setup";sim.msg="";sim.focus=null}
+  else if(a=="wrong"){sim.qs=sim.qs.filter(function(q,k){return sim.ans[k]!==q.g});sim.ans=[];sim.i=0;sim.warn=false;sim.t0=Date.now();sim.el=0;sim.msg="";sim.phase="run"}
+  else if(a=="star"){var w=stats().list.filter(function(c){return c.id&&c.ok/c.t<0.9});w.forEach(function(c){st.star[c.id]=1});save();render();sim.note="⭐ "+w.length+" conteúdo(s) marcado(s) como prioridade no checklist."}
+  else if(a=="weak"){
+    var w2=stats().list.filter(function(c){return c.id&&c.ok/c.t<0.9});if(!w2.length)return;
+    sim.focus={};sim.sel={};w2.forEach(function(c){sim.focus[c.id]=1;sim.sel[c.si]=1});
+    sim.total=Math.min(20,Math.max(6,w2.length*2));simGo();return}
+  renderSim();
+  if(a=="prev"||a=="next"||a=="jump"||a=="fin"||a=="wrong"||a=="new")window.scrollTo({top:0,behavior:"smooth"});
+};
+$("vsim").onchange=function(e){if(e.target.id=="onlyst")sim.only=e.target.checked};
+document.querySelector(".nav").onclick=function(e){
+  var b=e.target.closest("button");if(!b)return;view=b.dataset.v;
+  [].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});
+  $("vchk").hidden=view!="chk";$("vsim").hidden=view!="sim";$("vred").hidden=view!="red";$("vprog").hidden=view!="prog";$("vperf").hidden=view!="perf";
+  if(view=="sim")renderSim();if(view=="red")renderRed();if(view=="prog")renderProg();if(view=="perf")renderPerfil();
+};
+renderSim();
+var RK="enem2027red",RH="enem2027redh",redH=[],redCtl=null;
+var red={phase:"setup",tema:"",textos:[],draft:"",msg:"",gen:false,res:null,step:""};
+try{var r0=JSON.parse(localStorage.getItem(RK)||"null");if(r0&&r0.tema){red.tema=r0.tema;red.textos=r0.textos||[];red.draft=r0.draft||"";red.phase="write"}}catch(e){}
+try{var r1=localStorage.getItem(RH);if(r1)redH=JSON.parse(r1)}catch(e){}
+function saveRed(){try{localStorage.setItem(RK,JSON.stringify({tema:red.tema,textos:red.textos,draft:red.draft}))}catch(e){}}
+function clearRed(){try{localStorage.removeItem(RK)}catch(e){}}
+function saveRH(){try{localStorage.setItem(RH,JSON.stringify(redH.slice(-12)))}catch(e){}}
+var EIXOS=["educação","saúde e bem-estar","meio ambiente e clima","tecnologia e inteligência artificial","trabalho e economia","cidadania e direitos humanos","cultura e identidade","desigualdades sociais","comunicação e redes sociais","segurança pública","envelhecimento da população","cidades e mobilidade"];
+var CN=["Domínio da norma culta","Compreensão da proposta e do tema","Argumentação e projeto de texto","Coesão e coerência","Proposta de intervenção"];
+function lvlR(n){return n>=900?["🏆","Excelência","#16a34a"]:n>=800?["🥇","Muito bom","#0ea5e9"]:n>=700?["🥈","Bom","#14b8a6"]:n>=600?["🥉","Regular","#f59e0b"]:n>=400?["📈","Em desenvolvimento","#f97316"]:["🚨","Precisa de base","#ef4444"]}
+function wc(s){var m=s.trim().match(/\S+/g);return m?m.length:0}
+function setupRed(){
+  var hs=redH.length?'<div class="lb" style="margin-top:14px">Suas últimas redações</div>'+redH.slice().reverse().slice(0,5).map(function(h){var L=lvlR(h.n);return '<div class="mut">'+esc(h.d)+' · <b>'+h.n+'</b> ('+L[0]+' '+L[1]+') · C1 '+h.c[0]+' · C2 '+h.c[1]+' · C3 '+h.c[2]+' · C4 '+h.c[3]+' · C5 '+h.c[4]+' · '+esc(h.t)+'</div>'}).join(""):'';
+  return '<div class="card"><h2>✍️ Redação ENEM</h2><p class="mut">Escreva uma redação dissertativo-argumentativa e receba a correção pelas 5 competências do ENEM (0 a 1000). Seguindo o regulamento, dois corretores virtuais avaliam de forma independente e, havendo discrepância, um terceiro corretor decide.</p>'+
+  '<div class="lb">Escolha o tema</div><input class="inp" id="rtema" type="text" placeholder="Digite um tema, ex.: Desafios para ..." value="'+esc(red.tema)+'">'+
+  '<div class="qn"><button class="btn" data-rd="mine">📝 Usar meu tema</button><button class="btn" data-rd="rand"'+(SMP&&!red.gen?'':' disabled')+'>'+(red.gen?'⏳ Gerando…':'🎲 Tema aleatório')+'</button></div>'+
+  (red.msg?'<p class="mut">'+esc(red.msg)+'</p>':'')+(SMP?'':'<p class="mut">Tema aleatório e correção só funcionam com o site aberto dentro do Claude.</p>')+hs+'</div>';
+}
+function writeRed(){
+  var tx=red.textos.length?'<details open><summary>Textos motivadores</summary>'+red.textos.map(function(x,i){return '<p style="font-size:14.5px"><b>Texto '+(i+1)+'.</b> '+esc(x)+'</p>'}).join("")+'</details>':(SMP?'<div class="qn"><button class="btn" data-rd="textos"'+(red.gen?' disabled':'')+'>'+(red.gen?'⏳ Gerando…':'📚 Gerar textos motivadores para este tema')+'</button></div>':'');
+  return '<div class="card"><div class="mut">Tema da redação</div><h2>'+esc(red.tema)+'</h2>'+tx+
+  '<p class="mut">Instruções (como no ENEM): texto dissertativo-argumentativo em prosa, na modalidade escrita formal, com cerca de 8 a 30 linhas, apresentando proposta de intervenção que respeite os direitos humanos. Título é opcional.</p>'+
+  '<textarea class="ta" id="rtxt" placeholder="Escreva sua redação aqui…">'+esc(red.draft)+'</textarea><div class="mut" id="rcnt"></div>'+
+  (red.msg?'<p class="mut">'+esc(red.msg)+'</p>':'')+
+  '<div class="qn"><button class="btn" data-rd="back">← Trocar tema</button><button class="btn" data-rd="eval" style="background:#4f46e5;color:#fff"'+(SMP?'':' disabled')+'>Finalizar e avaliar ✔</button></div></div>';
+}
+function updCnt(){
+  var el=$("rcnt");if(!el)return;
+  var w=wc(red.draft),l=Math.ceil(w/10);
+  el.textContent=w+" palavras · cerca de "+l+" linhas manuscritas"+(w&&l<8?" (abaixo do mínimo de 8)":l>30?" (acima do limite de 30)":"");
+}
+function doneRed(){
+  var r=red.res,L=lvlR(r.total);
+  var corr=r.cors.map(function(c,i){return 'Corretor '+(i+1)+': '+(c.anulada?'anulada':c.total)}).join(" · ");
+  var regra=r.third?'Houve discrepância entre os corretores 1 e 2 (mais de 100 pontos no total ou mais de 80 em uma competência), então um terceiro corretor avaliou. A nota final de cada competência é a média entre a nota do terceiro corretor e a do corretor mais próxima.':r.single?'Só um corretor conseguiu concluir a avaliação desta vez.':'Não houve discrepância: a nota é a média dos dois corretores.';
+  var head;
+  if(r.anulada)head='<div class="big">0</div><div style="text-align:center"><span class="badge" style="background:#ef4444;font-size:15px">🚫 Redação anulada</span></div><p style="text-align:center;font-size:14.5px"><b>Motivo:</b> '+esc(r.motivo||"não atendeu aos critérios mínimos")+'</p>';
+  else head='<div class="big">'+r.total+'<span style="font-size:22px">/1000</span></div><div style="text-align:center"><span class="badge" style="background:'+L[2]+';font-size:15px">'+L[0]+' '+L[1]+'</span></div>';
+  var comps=r.comps.map(function(c,i){var l=lvl(c.nota/2);var f=r.ref.competencias[i];return '<div style="margin-top:10px"><b>C'+(i+1)+' · '+CN[i]+'</b> <span class="badge" style="background:'+l[2]+'">'+c.nota+'/200</span>'+bar(c.nota/2,l)+
+    '<div style="font-size:14.5px">'+esc(f.justificativa||"")+'</div>'+
+    (f.fortes&&f.fortes.length?'<div class="mut">✅ '+f.fortes.map(esc).join(" · ")+'</div>':'')+(f.melhorar&&f.melhorar.length?'<div class="mut">🔧 '+f.melhorar.map(esc).join(" · ")+'</div>':'')+'</div>'}).join("");
+  var pp=r.ref.proposta||{},EL=[["agente","Agente"],["acao","Ação"],["meio","Meio/modo"],["finalidade","Finalidade"],["detalhamento","Detalhamento"]];
+  var prop='<div class="card"><h2>Proposta de intervenção</h2>'+EL.map(function(e){return '<span class="chip'+(pp[e[0]]?' on':'')+'" style="--c:var(--ok);cursor:default">'+(pp[e[0]]?'✔':'✖')+' '+e[1]+'</span>'}).join("")+'<p class="mut">'+esc(pp.comentario||"")+'</p>';
+  var rp=r.ref.repertorio||{};
+  prop+='<div class="lb">Repertório sociocultural</div><p style="font-size:14.5px;margin:2px 0">'+esc(rp.citado||"Nenhum repertório identificado")+'</p><span class="chip'+(rp.legitimado?' on':'')+'" style="--c:var(--ok);cursor:default">'+(rp.legitimado?'✔':'✖')+' Legitimado</span><span class="chip'+(rp.pertinente?' on':'')+'" style="--c:var(--ok);cursor:default">'+(rp.pertinente?'✔':'✖')+' Pertinente</span><span class="chip'+(rp.produtivo?' on':'')+'" style="--c:var(--ok);cursor:default">'+(rp.produtivo?'✔':'✖')+' Produtivo</span><p class="mut">'+esc(rp.comentario||"")+'</p></div>';
+  var tr=(r.ref.trechos||[]).slice(0,8).map(function(x){var ok=x.tipo=="acerto";return '<div class="tr"><span class="badge" style="background:'+(ok?'var(--ok)':'#ef4444')+'">'+(ok?'✔':'✖')+' C'+esc(x.comp)+'</span> <i>“'+esc(x.trecho)+'”</i><br>'+esc(x.comentario)+'</div>'}).join("");
+  return '<div class="card"><h2>Resultado da redação</h2><div class="mut" style="text-align:center">'+esc(red.tema)+'</div>'+head+'<p class="mut" style="text-align:center">'+corr+'</p><p class="mut">'+regra+'</p></div>'+
+  (r.anulada?'':'<div class="card"><h2>Notas por competência</h2>'+comps+'</div>'+prop+(tr?'<div class="card"><h2>Trechos comentados</h2>'+tr+'</div>':''))+
+  '<div class="card"><h2>Resumo e próximos passos</h2><p style="font-size:14.5px">'+esc(r.ref.resumo||"")+'</p>'+((r.ref.passos||[]).map(function(x,i){return '<div class="rw"><span>'+(i+1)+'.</span><span>'+esc(x)+'</span></div>'}).join(""))+
+  '<p class="mut">Avaliação feita por IA seguindo a Matriz de Referência do Inep. Ela não substitui um corretor humano e, por ser texto digitado, não avalia caligrafia, margens nem legibilidade. Use como treino.</p>'+
+  '<div class="qn"><button class="btn" data-rd="rewrite">✏️ Reescrever</button><button class="btn" data-rd="new">Nova redação</button></div></div>'+
+  '<details><summary>Sua redação</summary><div class="qs">'+esc(red.draft)+'</div></details>';
+}
+function renderRed(){
+  var h;
+  if(red.phase=="setup")h=setupRed();
+  else if(red.phase=="write")h=writeRed();
+  else if(red.phase=="eval")h='<div class="card"><h2>⏳ Corrigindo sua redação…</h2><p class="mut">'+esc(red.step)+' Isso pode levar alguns minutos; mantenha a página aberta.</p><button class="btn" data-rd="stop">⏹ Cancelar</button></div>';
+  else h=doneRed();
+  $("vred").innerHTML=h;
+  if(red.phase=="write")updCnt();
+}
+function snap(n){n=+n;return isNaN(n)?null:Math.max(0,Math.min(200,Math.round(n/40)*40))}
+function cleanEv(x){
+  if(!x||!Array.isArray(x.competencias)||x.competencias.length<5)return null;
+  var an=!!x.anulada,cs=x.competencias.slice(0,5).map(function(c){var n=snap(c&&c.nota);return n==null?null:{nota:an?0:n,justificativa:String(c.justificativa||""),fortes:Array.isArray(c.fortes)?c.fortes.map(String).slice(0,2):[],melhorar:Array.isArray(c.melhorar)?c.melhorar.map(String).slice(0,2):[]}});
+  if(cs.indexOf(null)>=0)return null;
+  var tot=cs.reduce(function(a,c){return a+c.nota},0);
+  return{anulada:an,motivo:String(x.motivo||""),competencias:cs,total:tot,trechos:Array.isArray(x.trechos)?x.trechos:[],proposta:x.proposta||{},repertorio:x.repertorio||{},resumo:String(x.resumo||""),passos:Array.isArray(x.passos)?x.passos.map(String).slice(0,3):[]};
+}
+function discord(a,b){
+  if(a.anulada!=b.anulada)return true;
+  if(Math.abs(a.total-b.total)>100)return true;
+  for(var i=0;i<5;i++)if(Math.abs(a.competencias[i].nota-b.competencias[i].nota)>80)return true;
+  return false;
+}
+function mergeEv(evs){
+  var an=evs.filter(function(e){return e.anulada}).length,anulada=an*2>evs.length;
+  var valid=evs.filter(function(e){return !e.anulada}),ref=valid[0]||evs[0],comps=[];
+  for(var i=0;i<5;i++){
+    var n=0;
+    if(!anulada){
+      var c3=evs.length==3&&!evs[2].anulada?evs[2]:null,others=valid.filter(function(e){return e!==c3});
+      if(c3&&others.length){var v=c3.competencias[i].nota,best=others[0].competencias[i].nota;others.forEach(function(o){var x=o.competencias[i].nota;if(Math.abs(x-v)<Math.abs(best-v))best=x});n=(v+best)/2}
+      else{var a=valid.slice(0,2).map(function(e){return e.competencias[i].nota});n=a.reduce(function(s,x){return s+x},0)/a.length}
+    }
+    comps.push({nota:Math.round(n)});
+  }
+  var total=comps.reduce(function(a,c){return a+c.nota},0);
+  var mot=(evs.filter(function(e){return e.anulada})[0]||{}).motivo||"";
+  return{anulada:anulada,motivo:mot,comps:comps,total:total,ref:ref,cors:evs,third:evs.length==3,single:evs.length==1};
+}
+function evalRed(){
+  var w=wc(red.draft),lines=Math.ceil(w/10);
+  if(w<30){red.msg="Escreva um pouco mais antes de finalizar (mínimo de cerca de 30 palavras para a correção).";renderRed();return}
+  red.msg="";red.phase="eval";red.step="Corretores 1 e 2 avaliando de forma independente.";renderRed();
+  redCtl=new AbortController();
+  var pr="Você é corretor treinado da redação do ENEM e aplica rigorosamente a Matriz de Referência e a Cartilha do Participante do Inep. Avalie a redação abaixo, escrita sobre o tema \""+red.tema+"\".\n"+
+  (red.textos.length?"Textos motivadores da proposta:\n"+red.textos.map(function(x,i){return "Texto "+(i+1)+": "+x}).join("\n")+"\n":"")+
+  "\nCada competência recebe nota em um dos níveis 0, 40, 80, 120, 160 ou 200 (somente esses valores).\n"+
+  "C1 Domínio da modalidade escrita formal da língua portuguesa (200: no máximo 2 desvios gramaticais ou de convenções da escrita, sem escolhas inadequadas de registro; níveis menores conforme quantidade e gravidade dos desvios).\n"+
+  "C2 Compreensão da proposta e aplicação de conceitos das várias áreas do conhecimento, dentro da estrutura dissertativo-argumentativa (200: argumentação consistente com repertório sociocultural produtivo, ou seja, legitimado, pertinente ao tema e usado como argumento, e excelente domínio do tipo textual com introdução, desenvolvimento e conclusão; repertório apenas copiado dos textos motivadores ou não pertinente limita a nota; tangenciamento do tema limita a C2 a no máximo 40).\n"+
+  "C3 Seleção, relação, organização e interpretação de informações, fatos, opiniões e argumentos em defesa de um ponto de vista (200: projeto de texto estratégico, consistente e organizado, com autoria; argumentos genéricos, contraditórios ou pouco desenvolvidos reduzem a nota).\n"+
+  "C4 Mecanismos linguísticos necessários para a argumentação (200: articula muito bem as partes do texto, com repertório diversificado de recursos coesivos dentro e entre parágrafos, sem repetições ou inadequações).\n"+
+  "C5 Proposta de intervenção que respeite os direitos humanos, com cinco elementos: agente, ação, meio/modo, finalidade e detalhamento (200: os 5 elementos, articulados ao tema e à discussão do texto; 160: 4; 120: 3; 80: 2; 40: 1; 0: nenhum ou proposta que desrespeite os direitos humanos).\n"+
+  "ANULAÇÃO (nota zero em todas as competências): fuga total ao tema; não atendimento ao tipo dissertativo-argumentativo; texto com até 7 linhas próprias (aqui: menos de 8 linhas estimadas); cópia dos textos motivadores sem texto próprio suficiente; parte deliberadamente desconectada do tema; impropérios ou identificação do candidato. Desrespeito aos direitos humanos zera apenas a C5.\n"+
+  "Dados do texto: "+w+" palavras, cerca de "+lines+" linhas manuscritas. O texto foi digitado: não avalie caligrafia, margens, rasuras nem legibilidade.\n"+
+  "Seja rigoroso e realista como um corretor do Inep: não infle notas; 1000 é raríssimo. Só cite trechos que existam literalmente no texto.\n"+
+  "Responda SOMENTE com JSON válido com as chaves: \"anulada\" (boolean), \"motivo\" (string, vazia se não anulada), \"competencias\" (array de 5 objetos com \"nota\", \"justificativa\" (até 60 palavras), \"fortes\" (até 2 strings curtas) e \"melhorar\" (até 2 strings curtas)), \"trechos\" (array de 4 a 8 objetos com \"trecho\" (cópia literal curta), \"comp\" (1 a 5), \"tipo\" (\"acerto\" ou \"erro\") e \"comentario\" (até 30 palavras)), \"proposta\" (objeto com os booleans \"agente\", \"acao\", \"meio\", \"finalidade\", \"detalhamento\" e a string \"comentario\"), \"repertorio\" (objeto com \"citado\" (string), \"legitimado\", \"pertinente\" e \"produtivo\" (booleans) e \"comentario\"), \"resumo\" (até 80 palavras) e \"passos\" (array de 3 ações práticas para melhorar a nota).\n\nREDAÇÃO:\n"+red.draft;
+  function one(){return SMP.json(pr+"\n[corretor "+Math.random().toString(36).slice(2,6)+"]",{modelTier:"complex",cache:false,signal:redCtl.signal}).then(cleanEv).catch(function(e){if(e&&e.code=="cancelled")throw e;return null})}
+  Promise.all([one(),one()]).then(function(r){
+    var ev=r.filter(Boolean);
+    if(!ev.length)throw {code:"fail"};
+    if(ev.length==2&&discord(ev[0],ev[1])){
+      red.step="Discrepância entre os corretores 1 e 2: terceiro corretor avaliando.";renderRed();
+      return one().then(function(c3){if(c3)ev.push(c3);return ev});
+    }
+    return ev;
+  }).then(function(ev){
+    var res=mergeEv(ev);res.cors=ev.map(function(e){return{anulada:e.anulada,total:e.total}});
+    red.res=res;red.phase="done";
+    redH.push({d:new Date().toLocaleDateString("pt-BR"),t:red.tema.slice(0,60),n:res.total,c:res.comps.map(function(c){return c.nota})});saveRH();addProg("red",{t:red.tema.slice(0,80),n:res.total,c:res.comps.map(function(c){return c.nota}),an:res.anulada?1:0});
+    renderRed();window.scrollTo({top:0,behavior:"smooth"});
+  }).catch(function(e){
+    red.phase="write";red.msg=e&&e.code=="cancelled"?"Avaliação cancelada.":e&&e.code=="not_granted"?"Para corrigir é preciso permitir o uso do Claude quando a página perguntar.":"Não foi possível corrigir agora. Tente de novo em instantes.";renderRed();
+  });
+}
+function randTema(){
+  var eixo=EIXOS[Math.floor(Math.random()*EIXOS.length)];
+  red.gen=true;red.msg="";renderRed();
+  SMP.json("Crie um tema de redação INÉDITO no estilo do ENEM sobre o eixo \""+eixo+"\", com recorte relevante para o Brasil atual, formulado como frase temática (por exemplo \"Desafios para...\", \"Caminhos para...\" ou \"Impactos de... na sociedade brasileira\"). Não reutilize temas oficiais já cobrados. Escreva 3 textos motivadores curtos (40 a 80 palavras cada), originais, em linguagem jornalística ou informativa, baseados em fatos amplamente conhecidos ou descritos de forma geral; NÃO invente números, datas, estudos, instituições ou citações. Responda SOMENTE com JSON: {\"tema\": string, \"textos\": [string, string, string]}. Variação: "+Math.random().toString(36).slice(2,8),{modelTier:"default",cache:false}).then(function(a){
+    if(!a||typeof a.tema!="string"||!Array.isArray(a.textos)||!a.textos.length)throw {};
+    red.tema=a.tema.trim();red.textos=a.textos.slice(0,3).map(String);red.draft="";red.phase="write";saveRed();
+  }).catch(function(e){red.msg=e&&e.code=="not_granted"?"Para gerar o tema é preciso permitir o uso do Claude.":"Não consegui gerar um tema agora. Tente de novo."}).then(function(){red.gen=false;renderRed()});
+}
+function genTextos(){
+  red.gen=true;renderRed();
+  SMP.json("Escreva 3 textos motivadores curtos (40 a 80 palavras cada) para uma proposta de redação do ENEM com o tema \""+red.tema+"\". Devem ser originais, em linguagem jornalística ou informativa, baseados em fatos amplamente conhecidos ou descritos de forma geral; NÃO invente números, datas, estudos, instituições ou citações. Responda SOMENTE com JSON: {\"textos\": [string, string, string]}. Variação: "+Math.random().toString(36).slice(2,8),{modelTier:"default",cache:false}).then(function(a){
+    if(a&&Array.isArray(a.textos)&&a.textos.length){red.textos=a.textos.slice(0,3).map(String);saveRed()}
+  }).catch(function(){red.msg="Não consegui gerar os textos agora."}).then(function(){red.gen=false;renderRed()});
+}
+$("vred").onclick=function(e){
+  var b=e.target.closest("[data-rd]");if(!b)return;
+  var a=b.dataset.rd;
+  if(a=="mine"){var v=($("rtema").value||"").trim();if(v.length<8){red.msg="Digite um tema com pelo menos algumas palavras.";renderRed();return}red.tema=v;red.textos=[];red.draft="";red.msg="";red.phase="write";saveRed()}
+  else if(a=="rand"){if(SMP)randTema();return}
+  else if(a=="textos"){if(SMP)genTextos();return}
+  else if(a=="back"){red.phase="setup";red.msg=""}
+  else if(a=="eval"){if(SMP)evalRed();return}
+  else if(a=="stop"){if(redCtl)redCtl.abort();return}
+  else if(a=="rewrite"){red.phase="write";red.msg=""}
+  else if(a=="new"){red.phase="setup";red.tema="";red.textos=[];red.draft="";red.msg="";clearRed()}
+  renderRed();window.scrollTo({top:0,behavior:"smooth"});
+};
+$("vred").oninput=function(e){
+  if(e.target.id=="rtxt"){red.draft=e.target.value;saveRed();updCnt()}
+  else if(e.target.id=="rtema"){red.tema=e.target.value}
+};
+renderRed();
+(function(){var K2="enem2027th";
+  try{var v=localStorage.getItem(K2);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}
+  $("tg").onclick=function(){var d=document.documentElement,cur=d.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"),nx=cur=="dark"?"light":"dark";d.setAttribute("data-theme",nx);try{localStorage.setItem(K2,nx)}catch(e){}};
+})();
+var PK="enem2027prog",prog={red:[],sim:[],goal:{red:900,sim:90,exam:""},agenda:[],mig:0};
+try{var p0=JSON.parse(localStorage.getItem(PK)||"null");if(p0)prog=Object.assign(prog,p0)}catch(e){}
+prog.red=prog.red||[];prog.sim=prog.sim||[];prog.agenda=prog.agenda||[];prog.goal=prog.goal||{red:900,sim:90,exam:""};
+function saveProg(){try{localStorage.setItem(PK,JSON.stringify(prog))}catch(e){}}
+function pad2(n){return ("0"+n).slice(-2)}
+function todayISO(){var d=new Date();return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())}
+function fmtD(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?m[3]+"/"+m[2]+"/"+m[1]:"—"}
+function brISO(s){var m=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(s||"");return m?m[3]+"-"+pad2(+m[2])+"-"+pad2(+m[1]):todayISO()}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,5)}
+if(!prog.mig){hist.forEach(function(h){prog.sim.push({id:uid(),d:brISO(h.d),a:h.a,t:h.t,g:h.g?1:0,src:"auto"})});redH.forEach(function(h){prog.red.push({id:uid(),d:brISO(h.d),t:h.t,n:h.n,c:h.c,src:"auto"})});prog.mig=1;saveProg()}
+function addProg(k,r){
+  r.id=uid();r.d=todayISO();r.src="auto";prog[k].push(r);
+  var tp=k,td=todayISO();
+  var ag=prog.agenda.filter(function(a){return !a.done&&a.tipo==tp&&a.d<=td}).sort(function(a,b){return a.d<b.d?-1:1})[0];
+  if(ag)ag.done=true;
+  saveProg();
+}
+function byD(a,b){return a.d<b.d?-1:a.d>b.d?1:0}
+function stat(arr,fn){
+  if(!arr.length)return null;
+  var v=arr.map(fn),last=v[v.length-1],prev=v.length>1?v[v.length-2]:null;
+  return{last:last,best:Math.max.apply(null,v),avg:Math.round(v.reduce(function(a,b){return a+b},0)/v.length),n:v.length,d:prev==null?null:last-prev};
+}
+function dlt(d,u){return d==null?'':'<span style="color:'+(d>0?'var(--ok)':d<0?'#ef4444':'var(--mut)')+'">'+(d>0?'▲ +':d<0?'▼ ':'= ')+(d||'')+u+'</span>'}
+function stt(label,val,sub){return '<div class="stt"><div class="mut">'+label+'</div><b>'+val+'</b><div>'+sub+'</div></div>'}
+function chart(pts,max,goal,unit){
+  if(!pts.length)return '<p class="mut">Ainda sem registros. Faça uma atividade ou adicione um registro abaixo.</p>';
+  var W=320,H=150,pl=34,pr=10,pt=10,pb=22,iw=W-pl-pr,ih=H-pt-pb,n=pts.length;
+  var t0=Date.parse(pts[0].d),t1=Date.parse(pts[n-1].d);
+  function X(i){return n==1?pl+iw/2:t1==t0?pl+iw*i/(n-1):pl+(Date.parse(pts[i].d)-t0)/(t1-t0)*iw}
+  function Y(v){return pt+ih-Math.min(v,max)/max*ih}
+  var s='<svg class="ch" viewBox="0 0 '+W+' '+H+'">';
+  [0,.25,.5,.75,1].forEach(function(f){var y=Y(max*f);s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="var(--bd)" stroke-width="1"/><text x="'+(pl-5)+'" y="'+(y+3)+'" text-anchor="end">'+Math.round(max*f)+'</text>'});
+  if(goal>0&&goal<=max)s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(goal)+'" y2="'+Y(goal)+'" stroke="var(--ok)" stroke-width="1" stroke-dasharray="4 3"/><text x="'+(W-pr)+'" y="'+(Y(goal)-3)+'" text-anchor="end" style="fill:var(--ok)">meta '+goal+unit+'</text>';
+  if(n>1)s+='<polyline fill="none" stroke="var(--st)" stroke-width="2" points="'+pts.map(function(p,i){return X(i)+','+Y(p.v)}).join(" ")+'"/>';
+  pts.forEach(function(p,i){s+='<circle cx="'+X(i)+'" cy="'+Y(p.v)+'" r="3.5" fill="var(--st)"/>'});
+  var lp=pts[n-1];s+='<text x="'+X(n-1)+'" y="'+(Y(lp.v)-7)+'" text-anchor="middle" style="fill:var(--tx);font-weight:700">'+lp.v+unit+'</text>';
+  s+='<text x="'+pl+'" y="'+(H-6)+'" text-anchor="start">'+fmtD(pts[0].d).slice(0,5)+'</text>'+(n>1?'<text x="'+(W-pr)+'" y="'+(H-6)+'" text-anchor="end">'+fmtD(pts[n-1].d).slice(0,5)+'</text>':'');
+  return s+'</svg>';
+}
+function renderProg(){
+  var R=prog.red.slice().sort(byD),Sm=prog.sim.slice().sort(byD),g=prog.goal,td=todayISO(),h="";
+  var sr=stat(R,function(r){return r.n}),ss=stat(Sm,function(r){return Math.round(r.a/r.t*100)});
+  var days="";
+  if(g.exam){var dd=Math.round((Date.parse(g.exam)-Date.parse(td))/86400000);days=dd>0?'Faltam <b>'+dd+'</b> dias para a prova':dd==0?'A prova é <b>hoje</b>! 🍀':'A data da prova já passou'}
+  h+='<div class="card"><h2>📈 Meu progresso</h2><p class="mut">'+(days||'Defina a data da prova em "Metas e agenda" para ver a contagem regressiva.')+'</p><div class="sgrid">'+
+    stt('Redação · última nota',sr?sr.last:'—',sr?dlt(sr.d,' pts')+' <span class="mut">melhor '+sr.best+' · média '+sr.avg+'</span>':'<span class="mut">sem registros</span>')+
+    stt('Simulado · último',ss?ss.last+'%':'—',ss?dlt(ss.d,'%')+' <span class="mut">melhor '+ss.best+'% · média '+ss.avg+'%</span>':'<span class="mut">sem registros</span>')+'</div>'+
+    (sr&&g.red?'<p class="mut">Meta da redação: '+g.red+' · '+(sr.last>=g.red?'✅ atingida na última':'faltam '+(g.red-sr.last)+' pontos')+'</p>':'')+
+    (ss&&g.sim?'<p class="mut">Meta dos simulados: '+g.sim+'% · '+(ss.last>=g.sim?'✅ atingida no último':'faltam '+(g.sim-ss.last)+' pontos percentuais')+'</p>':'')+'</div>';
+  // Redação
+  var wc2=R.filter(function(r){return r.c&&r.c.length==5}),cr="";
+  if(wc2.length){
+    var lastc=wc2[wc2.length-1].c,prevc=wc2.length>1?wc2[wc2.length-2].c:null,avg=[0,0,0,0,0];
+    wc2.forEach(function(r){r.c.forEach(function(v,i){avg[i]+=v})});avg=avg.map(function(v){return Math.round(v/wc2.length)});
+    var wk=avg.indexOf(Math.min.apply(null,avg));
+    cr='<div class="lb">Competências (último registro)</div>'+lastc.map(function(v,i){var l=lvl(v/2);return '<div><b>C'+(i+1)+'</b> <span class="mut">'+CN[i]+'</span> <span class="tag" style="background:'+l[2]+'">'+v+'</span> '+(prevc?dlt(v-prevc[i],''):'')+' <span class="mut">média '+avg[i]+'</span>'+bar(v/2,l)+'</div>'}).join("")+(wc2.length>1?'<p class="mut">Competência mais fraca na média: <b>C'+(wk+1)+' · '+CN[wk]+'</b>.</p>':'');
+  }
+  h+='<div class="card"><h2>✍️ Notas da redação</h2>'+chart(R.map(function(r){return{d:r.d,v:r.n}}),1000,+g.red,'')+cr+
+    '<div class="lb">Registros</div>'+(R.slice().reverse().slice(0,30).map(function(r){var l=lvlR(r.n);return '<div class="rw2"><input type="date" data-pd="red:'+r.id+'" value="'+r.d+'"><span class="gr"><b>'+r.n+'</b> '+l[0]+' <span class="mut">'+esc(r.t||"")+(r.c?' · '+r.c.join('/'):'')+(r.src=="manual"?' · manual':'')+'</span></span><button class="x" data-pa="delred" data-id="'+r.id+'" aria-label="Apagar">✕</button></div>'}).join("")||'<p class="mut">Nenhum registro.</p>')+
+    '<div class="lb">Adicionar nota manualmente</div><div class="fm"><label>Data<input type="date" id="fr_d" value="'+td+'"></label><label>Tema (opcional)<input type="text" id="fr_t" placeholder="Tema"></label></div><div class="fm">'+
+    [1,2,3,4,5].map(function(i){return '<label>C'+i+'<select id="fr_c'+i+'">'+[0,40,80,120,160,200].map(function(v){return '<option'+(v==120?' selected':'')+'>'+v+'</option>'}).join("")+'</select></label>'}).join("")+'<button class="btn" data-pa="addred">+ Adicionar</button></div></div>';
+  // Simulados
+  var agg={};Sm.forEach(function(r){if(r.m)Object.keys(r.m).forEach(function(k){agg[k]=agg[k]||[0,0];agg[k][0]+=r.m[k][0];agg[k][1]+=r.m[k][1]})});
+  var mm=Object.keys(agg).length?'<div class="lb">Acerto por matéria (soma dos simulados)</div>'+Object.keys(agg).sort(function(a,b){return agg[a][0]/agg[a][1]-agg[b][0]/agg[b][1]}).map(function(k){var v=agg[k],q=pct(v[0],v[1]),l=lvl(q);return '<div><b>'+S[k].ic+' '+S[k].nm+'</b> <span class="mut">'+v[0]+'/'+v[1]+' ('+q+'%)</span> <span class="tag" style="background:'+l[2]+'">'+l[1]+'</span>'+bar(q,l)+'</div>'}).join(""):'';
+  h+='<div class="card"><h2>📝 Simulados</h2>'+chart(Sm.map(function(r){return{d:r.d,v:Math.round(r.a/r.t*100)}}),100,+g.sim,'%')+mm+
+    '<div class="lb">Registros</div>'+(Sm.slice().reverse().slice(0,30).map(function(r){var q=pct(r.a,r.t),l=lvl(q);return '<div class="rw2"><input type="date" data-pd="sim:'+r.id+'" value="'+r.d+'"><span class="gr"><b>'+r.a+'/'+r.t+'</b> ('+q+'%) '+l[0]+' <span class="mut">'+(r.g?'Geral':'Personalizado')+(r.src=="manual"?' · manual':'')+'</span></span><button class="x" data-pa="delsim" data-id="'+r.id+'" aria-label="Apagar">✕</button></div>'}).join("")||'<p class="mut">Nenhum registro.</p>')+
+    '<div class="lb">Adicionar simulado manualmente</div><div class="fm"><label>Data<input type="date" id="fs_d" value="'+td+'"></label><label>Tipo<select id="fs_g"><option value="1">Geral</option><option value="0">Personalizado</option></select></label><label>Acertos<input type="number" id="fs_a" min="0" style="width:80px"></label><label>Total<input type="number" id="fs_t" min="1" style="width:80px"></label><button class="btn" data-pa="addsim">+ Adicionar</button></div></div>';
+  // Metas e agenda
+  var AG=prog.agenda.slice().sort(byD),TN={sim:"📝 Simulado",red:"✍️ Redação",rev:"📚 Revisão"};
+  h+='<div class="card"><h2>🎯 Metas e agenda</h2><div class="fm"><label>Meta redação (0–1000)<input type="number" id="g_red" min="0" max="1000" value="'+(g.red||"")+'" style="width:100px"></label><label>Meta simulado (%)<input type="number" id="g_sim" min="0" max="100" value="'+(g.sim||"")+'" style="width:100px"></label><label>Data da prova<input type="date" id="g_exam" value="'+(g.exam||"")+'"></label></div>'+
+    '<div class="lb" style="margin-top:14px">Agenda de datas definidas</div>'+(AG.map(function(a){
+      var st2=a.done?'<span class="tag" style="background:var(--ok)">feito</span>':a.d<td?'<span class="tag" style="background:#ef4444">atrasado</span>':a.d==td?'<span class="tag" style="background:var(--st)">hoje</span>':'<span class="tag" style="background:var(--bd);color:var(--tx)">agendado</span>';
+      return '<div class="rw2"><b>'+fmtD(a.d)+'</b><span class="gr">'+TN[a.tipo]+(a.label?' · '+esc(a.label):'')+'</span>'+st2+'<button class="btn" data-pa="doneag" data-id="'+a.id+'">'+(a.done?'↩':'✔')+'</button><button class="x" data-pa="delag" data-id="'+a.id+'" aria-label="Apagar">✕</button></div>'}).join("")||'<p class="mut">Nada agendado. Marque datas para seus simulados, redações e revisões.</p>')+
+    '<div class="fm"><label>Data<input type="date" id="fa_d" value="'+td+'"></label><label>Tipo<select id="fa_t"><option value="sim">📝 Simulado</option><option value="red">✍️ Redação</option><option value="rev">📚 Revisão</option></select></label><label>Descrição (opcional)<input type="text" id="fa_l" placeholder="Ex.: simulado geral de 90"></label><button class="btn" data-pa="addag">+ Agendar</button></div>'+
+    '<p class="mut">Ao concluir um simulado ou uma redação aqui no site, o agendamento mais antigo pendente daquele tipo é marcado como feito.</p></div>';
+  h+='<div class="card"><h2>📤 Exportar</h2><div class="qn" style="flex-wrap:wrap">'+(DL?'<button class="btn" data-pa="csv">⬇️ Histórico (.csv)</button><button class="btn" data-pa="ics">📅 Agenda e prova (.ics)</button>':'<span class="mut">A exportação só funciona com o site aberto dentro do Claude.</span>')+'</div></div>';
+  $("vprog").innerHTML=h;
+}
+function pInt(id,def){var v=parseInt(($("vprog").querySelector("#"+id)||{}).value,10);return isNaN(v)?def:v}
+function pVal(id){return(($("vprog").querySelector("#"+id)||{}).value||"").trim()}
+$("vprog").onclick=function(e){
+  var b=e.target.closest("[data-pa]");if(!b)return;
+  var a=b.dataset.pa,id=b.dataset.id;
+  if(a=="delred"){prog.red=prog.red.filter(function(r){return r.id!=id})}
+  else if(a=="delsim"){prog.sim=prog.sim.filter(function(r){return r.id!=id})}
+  else if(a=="delag"){prog.agenda=prog.agenda.filter(function(r){return r.id!=id})}
+  else if(a=="doneag"){prog.agenda.forEach(function(r){if(r.id==id)r.done=!r.done})}
+  else if(a=="addred"){
+    var c=[1,2,3,4,5].map(function(i){return pInt("fr_c"+i,0)}),n=c.reduce(function(x,y){return x+y},0);
+    prog.red.push({id:uid(),d:pVal("fr_d")||todayISO(),t:pVal("fr_t")||"Registro manual",n:n,c:c,src:"manual"})}
+  else if(a=="addsim"){
+    var aa=pInt("fs_a",-1),tt=pInt("fs_t",0);
+    if(tt<1||aa<0||aa>tt){alert&&0;b.textContent="Confira acertos e total";return}
+    prog.sim.push({id:uid(),d:pVal("fs_d")||todayISO(),a:aa,t:tt,g:pVal("fs_g")=="1"?1:0,src:"manual"})}
+  else if(a=="addag"){prog.agenda.push({id:uid(),d:pVal("fa_d")||todayISO(),tipo:pVal("fa_t")||"sim",label:pVal("fa_l"),done:false})}
+  else if(a=="csv"&&DL){
+    var q=function(s){return '"'+String(s==null?"":s).replace(/"/g,'""')+'"'},rows=[["tipo","data","detalhe","resultado"]];
+    prog.red.slice().sort(byD).forEach(function(r){rows.push(["redacao",r.d,r.t,r.n])});
+    prog.sim.slice().sort(byD).forEach(function(r){rows.push(["simulado",r.d,r.g?"geral":"personalizado",r.a+"/"+r.t+" ("+pct(r.a,r.t)+"%)"])});
+    DL.save({filename:"progresso-enem-2027.csv",data:rows.map(function(r){return r.map(q).join(",")}).join("\n")}).catch(function(){});return}
+  else if(a=="ics"&&DL){
+    var stamp=new Date().toISOString().replace(/[-:]|\.\d{3}/g,""),ev=[];
+    function add(d,title,uidv){if(!d)return;var dt=d.replace(/-/g,"");ev.push("BEGIN:VEVENT\r\nUID:"+uidv+"@enem2027\r\nDTSTAMP:"+stamp+"\r\nDTSTART;VALUE=DATE:"+dt+"\r\nSUMMARY:"+title.replace(/[,;\n]/g," ")+"\r\nEND:VEVENT")}
+    prog.agenda.filter(function(x){return !x.done}).forEach(function(x){add(x.d,(TN2[x.tipo]||"")+" ENEM"+(x.label?": "+x.label:""),x.id)});
+    add(prog.goal.exam,"Prova do ENEM","exam");
+    if(!ev.length){b.textContent="Nada para exportar";return}
+    DL.save({filename:"agenda-enem-2027.ics",data:"BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Checklist ENEM 2027//PT\r\n"+ev.join("\r\n")+"\r\nEND:VCALENDAR\r\n"}).catch(function(){});return}
+  saveProg();renderProg();
+};
+var TN2={sim:"Simulado",red:"Redação",rev:"Revisão"};
+$("vprog").onchange=function(e){
+  var el=e.target;
+  if(el.dataset&&el.dataset.pd){var q=el.dataset.pd.split(":"),arr=prog[q[0]];arr.forEach(function(r){if(r.id==q[1]&&el.value)r.d=el.value});saveProg();renderProg();return}
+  if(el.id=="g_red"){prog.goal.red=Math.max(0,Math.min(1000,parseInt(el.value,10)||0));saveProg();renderProg()}
+  else if(el.id=="g_sim"){prog.goal.sim=Math.max(0,Math.min(100,parseInt(el.value,10)||0));saveProg();renderProg()}
+  else if(el.id=="g_exam"){prog.goal.exam=el.value;saveProg();renderProg()}
+};
+var PFK="enem2027perfil",perfil={nome:"",lema:"",curso:"",uni:"",sobre:"",foto:"",emoji:"🦉",moldura:"simples",accent:"ouro",dest:"",days:[]};
+try{var pf0=JSON.parse(localStorage.getItem(PFK)||"null");if(pf0)perfil=Object.assign(perfil,pf0)}catch(e){}
+perfil.days=perfil.days||[];
+function savePerfil(){try{localStorage.setItem(PFK,JSON.stringify(perfil))}catch(e){}}
+var LV=[["Calouro","🌱",0,"#8b949e"],["Aprendiz","📘",200,"#4aa3ff"],["Estudante","✏️",500,"#34c38f"],["Dedicado","🔥",1000,"#cd7f32"],["Focado","🎯",1800,"#c4ccd6"],["Persistente","🛡️",3000,"#2bb3b1"],["Veterano","⚔️",4600,"#e0b73a"],["Estrategista","🧠",6800,"#9fe0ff"],["Mestre","👑",9500,"#b28dff"],["Lenda do ENEM","🏆",13000,"#ff9d2e"]];
+var FR=[["simples","Simples",0,"var(--bd)"],["bronze","Bronze",3,"linear-gradient(135deg,#cd7f32,#7a4412)"],["prata","Prata",4,"linear-gradient(135deg,#f1f4f8,#8a95a3)"],["ouro","Ouro",6,"linear-gradient(135deg,#f6dc8a,#b8860b)"],["diamante","Diamante",8,"linear-gradient(135deg,#bfefff,#b28dff,#7ad7ff)"],["lendario","Lendário",9,"conic-gradient(from 0deg,#ff9d2e,#ff2bd6,#4aa3ff,#34c38f,#ff9d2e)"]];
+var ACC={ouro:["Ouro","#d4af37","#f2d27a"],esmeralda:["Esmeralda","#2fbf71","#8ff0b8"],safira:["Safira","#4aa3ff","#a6d3ff"],rubi:["Rubi","#e0455a","#ff9aa8"],ametista:["Ametista","#a77bff","#d2bcff"],laranja:["Laranja","#ff9d2e","#ffd199"]};
+var EMO=["🦉","🦊","🐯","🦁","🐼","🐺","🦅","🐉","🚀","📚","🧠","⚡"];
+var SHIELD="M50 5 L89 19 V50 C89 75 71 91 50 97 C29 91 11 75 11 50 V19 Z";
+function lvOf(xp){var i=0;LV.forEach(function(l,k){if(xp>=l[2])i=k});return i}
+function emblem(i,size,locked){
+  var c=LV[i][3];
+  return '<svg viewBox="0 0 100 100" width="'+size+'" height="'+size+'" style="'+(locked?'filter:grayscale(1);opacity:.35':'')+'"><defs><linearGradient id="eg'+i+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c+'"/><stop offset="1" stop-color="#1a1306" stop-opacity=".6"/></linearGradient></defs><path d="'+SHIELD+'" fill="url(#eg'+i+')" stroke="#fff" stroke-opacity=".65" stroke-width="3"/><path d="M50 14 L81 25 V50 C81 70 66 83 50 88 C34 83 19 70 19 50 V25 Z" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><text x="50" y="57" text-anchor="middle" font-size="34">'+LV[i][1]+'</text><rect x="33" y="74" width="34" height="15" rx="7" fill="#0a0908" fill-opacity=".8"/><text x="50" y="85.5" text-anchor="middle" font-size="10.5" fill="#fff" font-weight="700">'+(i+1)+'</text></svg>';
+}
+function streaks(days){
+  var s=days.slice().sort(),best=0,run=0,prev=null;
+  s.forEach(function(d){if(prev&&Math.round((Date.parse(d)-Date.parse(prev))/86400000)==1)run++;else run=1;if(run>best)best=run;prev=d});
+  var t=todayISO(),y=new Date(Date.now()-864e5),yi=y.getFullYear()+"-"+pad2(y.getMonth()+1)+"-"+pad2(y.getDate()),cur=0;
+  if(s.length){var last=s[s.length-1];if(last==t||last==yi){cur=1;for(var i=s.length-2;i>=0;i--){if(Math.round((Date.parse(s[i+1])-Date.parse(s[i]))/86400000)==1)cur++;else break}}}
+  return{best:best,cur:cur};
+}
+function markDay(){var d=todayISO();if(perfil.days.indexOf(d)<0){perfil.days.push(d);savePerfil()}}
+var _save=save;save=function(){_save();markDay()};
+var _addProg=addProg;addProg=function(k,r){_addProg(k,r);markDay()};
+function perfCalc(){
+  var W=[20,15,25,20,30],C={k:[0,0,0,0,0],full:0,subj:0,xc:0,xs:0,xr:0,xd:0,simN:0,simG:0,sim90:0,redN:0,red800:0,red900:0,red200:0};
+  S.forEach(function(s){var f=0;s.it.forEach(function(x){var b=st.sub[x.id]||0,c=0;for(var i=0;i<5;i++)if(b>>i&1){C.xc+=W[i];C.k[i]++;c++}if(c==5){C.xc+=50;C.full++;f++}});if(f==s.it.length)C.subj++});
+  prog.sim.forEach(function(r){var m=r.src=="manual"?.5:1,p=pct(r.a,r.t),x=r.a*2+(p>=90?50:p>=75?20:0);if(r.g)x=x*1.5;C.xs+=Math.round(x*m);C.simN++;if(r.g)C.simG++;if(p>=90)C.sim90++});
+  prog.red.forEach(function(r){var m=r.src=="manual"?.5:1;C.xr+=Math.round((r.an?5:Math.round(r.n/10)+(r.n>=900?100:r.n>=800?50:0))*m);C.redN++;if(r.n>=800)C.red800++;if(r.n>=900)C.red900++;if(r.c&&r.c.indexOf(200)>=0)C.red200++});
+  C.xd=perfil.days.length*10;C.xp=C.xc+C.xs+C.xr+C.xd;C.steps=C.k.reduce(function(a,b){return a+b},0);
+  var sk=streaks(perfil.days);C.best=sk.best;C.cur=sk.cur;return C;
+}
+var BADGES=[["ini","🌱","Primeiro passo","Conclua 1 etapa",function(C){return C.steps},1],["teo","📖","Teórico","20 teorias completas",function(C){return C.k[0]},20],["res","📝","Resumista","20 resumos feitos",function(C){return C.k[1]},20],["exe","🎯","Atirador","20 etapas de exercícios",function(C){return C.k[2]},20],["r7","🔁","Revisor","15 revisões de 7 dias",function(C){return C.k[3]},15],["r30","🗓️","Memória de elefante","15 revisões de 30 dias",function(C){return C.k[4]},15],["c1","✅","Conteúdo completo","1 conteúdo com 5/5",function(C){return C.full},1],["c10","🏅","Maratonista","10 conteúdos completos",function(C){return C.full},10],["c50","💯","Meio caminho","50 conteúdos completos",function(C){return C.full},50],["mat","🏆","Matéria dominada","Complete uma matéria inteira",function(C){return C.subj},1],["s3","🔥","Constância","3 dias seguidos",function(C){return C.best},3],["s7","⚡","Semana de foco","7 dias seguidos",function(C){return C.best},7],["s30","🌋","Mês imparável","30 dias seguidos",function(C){return C.best},30],["sim1","🧪","Simulador","Faça 1 simulado",function(C){return C.simN},1],["simg","🎓","Dia de prova","Faça 1 simulado geral",function(C){return C.simG},1],["sim90","📊","Excelência","90%+ em um simulado",function(C){return C.sim90},1],["red1","✍️","Escritor","Corrija 1 redação",function(C){return C.redN},1],["red8","🥇","Rumo ao topo","Redação com 800+",function(C){return C.red800},1],["red9","👑","Nota 900","Redação com 900+",function(C){return C.red900},1],["c200","⭐","Competência perfeita","200 em uma competência",function(C){return C.red200},1]];
+function applyAccent(){
+  var a=ACC[perfil.accent]||ACC.ouro,el=document.getElementById("accst");
+  if(!el){el=document.createElement("style");el.id="accst";document.head.appendChild(el)}
+  el.textContent=':root{--st:'+a[1]+'}.hero{border-color:'+a[1]+'}#hg{stroke:'+a[1]+'}.nav{border-top-color:'+a[1]+'}.nav button.on{color:'+a[1]+'}.card h2::after,.sh h2::after{background:'+a[1]+'}.go,.seg button.on{background:linear-gradient(135deg,'+a[2]+','+a[1]+')}.alt.on{border-color:'+a[1]+'}.alt.on b,.dots button.a{background:'+a[1]+';border-color:'+a[1]+'}.chips span{border-color:'+a[1]+'66}';
+}
+function avHtml(sz){
+  var fr=FR.filter(function(f){return f[0]==perfil.moldura})[0]||FR[0];
+  return '<div class="av" style="width:'+sz+'px;height:'+sz+'px;background:'+fr[3]+'"><div class="avi" style="font-size:'+Math.round(sz*.46)+'px">'+(perfil.foto?'<img alt="" src="'+perfil.foto+'">':perfil.emoji)+'</div></div>';
+}
+function toast(m){var e=document.createElement("div");e.className="toast";e.textContent=m;document.body.appendChild(e);setTimeout(function(){e.remove()},4200)}
+function miniPerfil(){
+  var C=perfCalc(),li=lvOf(C.xp);
+  var un=BADGES.filter(function(b){return b[4](C)>=b[5]}).map(function(b){return b[0]});
+  if(perfil.nv==null){perfil.nv=li;perfil.bd=un;savePerfil()}
+  else{
+    var msgs=[];
+    if(li>perfil.nv){msgs.push("🎉 Subiu para o nível "+(li+1)+": "+LV[li][0]+"!")}
+    var nb=un.filter(function(x){return(perfil.bd||[]).indexOf(x)<0});
+    nb.forEach(function(x){var b=BADGES.filter(function(y){return y[0]==x})[0];msgs.push(b[1]+" Novo distintivo: "+b[2])});
+    if(msgs.length||li!=perfil.nv){perfil.nv=li;perfil.bd=un;savePerfil();if(msgs.length)toast(msgs.join(" · "))}
+  }
+  var ch=document.querySelector(".chips"),c4=document.getElementById("c4");
+  if(ch&&!c4){c4=document.createElement("span");c4.id="c4";ch.appendChild(c4)}
+  if(c4)c4.textContent=LV[li][1]+" Nv "+(li+1)+" · "+C.xp+" XP"+(C.cur?" · 🔥"+C.cur:"");
+  applyAccent();
+}
+var _render=render;render=function(){_render();miniPerfil()};
+function renderPerfil(){
+  var C=perfCalc(),xp=C.xp,li=lvOf(xp),L=LV[li],nx=LV[li+1],h="";
+  var np=nx?Math.round((xp-L[2])/(nx[2]-L[2])*100):100;
+  var dest=BADGES.filter(function(b){return b[0]==perfil.dest&&b[4](C)>=b[5]})[0];
+  h+='<div class="card"><div class="pf"><div class="avw">'+avHtml(104)+'<div class="emb">'+emblem(li,50)+'</div></div><div class="pfi"><h2>'+esc(perfil.nome||"Estudante")+(dest?' <span title="'+esc(dest[2])+'">'+dest[1]+'</span>':'')+'</h2><div style="color:'+L[3]+';font-weight:700">Nível '+(li+1)+' · '+L[0]+'</div>'+(perfil.lema?'<div class="mut" style="font-style:italic">“'+esc(perfil.lema)+'”</div>':'')+(perfil.curso||perfil.uni?'<div class="mut">🎓 '+esc(perfil.curso)+(perfil.curso&&perfil.uni?' · ':'')+esc(perfil.uni)+'</div>':'')+'</div></div>'+
+    '<div class="xpb"><i style="width:'+np+'%"></i></div><div class="mut">'+xp+' XP'+(nx?' · faltam '+(nx[2]-xp)+' para o nível '+(li+2)+' ('+nx[0]+')':' · nível máximo!')+'</div>'+
+    '<div class="sgrid"><div class="stt"><div class="mut">Sequência atual</div><b>🔥 '+C.cur+'</b><div class="mut">melhor: '+C.best+' dias</div></div><div class="stt"><div class="mut">Conteúdos completos</div><b>'+C.full+'</b><div class="mut">de 167</div></div></div>'+
+    (perfil.sobre?'<p style="font-size:14.5px">'+esc(perfil.sobre)+'</p>':'')+(DL?'<div class="qn" style="margin-top:1
