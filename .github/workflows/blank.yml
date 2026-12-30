@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Checklist ENEM 2027 · Modelo 11 Preto e dourado</title>
 <meta name="claude:search" content="Checklist interativo de estudos para o ENEM 2027 com 10 matérias, 5 etapas por conteúdo (teoria, resumo, exercícios, revisão de 7 e 30 dias) e exigência de 90% de acerto nas revisões, com slides de aula gerados pelo Claude para cada conteúdo, que podem ser baixados em PowerPoint, e um simulado (personalizado ou geral de 45, 60 ou 90 questões) com questões inéditas no estilo ENEM e avaliação de desempenho por nível, além de uma aba de redação com correção pelas 5 competências do ENEM, progresso em anéis coloridos e links para videoaulas gratuitas no YouTube. Parecido com um planner ou tracker de estudos. Design: luxo em preto e dourado, títulos serifados e barra de abas fina embaixo. Inclui aba de progresso com gráficos de evolução das notas de redação e dos simulados por data, metas, agenda de datas e exportação. Aba de perfil com foto, moldura, distintivos, pontos (XP) e níveis com emblemas.">
-<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ENEM 2027"><meta name="theme-color" content="#0a0908"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ENEM 2027"><meta name="theme-color" content="#4f46e5">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#f4f5fb;--card:#fff;--tx:#161a26;--mut:#687086;--bd:#e4e7f0;--ok:#16a34a;--st:#f59e0b;
@@ -170,7 +170,6 @@ h1,h2,.hi h1,.sh h2,.card h2{font-family:"Playfair Display",Georgia,serif;font-w
 </style>
 <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="icon-192.png">
 </head>
 <body>
 <div class="wrap">
@@ -882,4 +881,6 @@ function renderPerfil(){
   h+='<div class="card"><div class="pf"><div class="avw">'+avHtml(104)+'<div class="emb">'+emblem(li,50)+'</div></div><div class="pfi"><h2>'+esc(perfil.nome||"Estudante")+(dest?' <span title="'+esc(dest[2])+'">'+dest[1]+'</span>':'')+'</h2><div style="color:'+L[3]+';font-weight:700">Nível '+(li+1)+' · '+L[0]+'</div>'+(perfil.lema?'<div class="mut" style="font-style:italic">“'+esc(perfil.lema)+'”</div>':'')+(perfil.curso||perfil.uni?'<div class="mut">🎓 '+esc(perfil.curso)+(perfil.curso&&perfil.uni?' · ':'')+esc(perfil.uni)+'</div>':'')+'</div></div>'+
     '<div class="xpb"><i style="width:'+np+'%"></i></div><div class="mut">'+xp+' XP'+(nx?' · faltam '+(nx[2]-xp)+' para o nível '+(li+2)+' ('+nx[0]+')':' · nível máximo!')+'</div>'+
     '<div class="sgrid"><div class="stt"><div class="mut">Sequência atual</div><b>🔥 '+C.cur+'</b><div class="mut">melhor: '+C.best+' dias</div></div><div class="stt"><div class="mut">Conteúdos completos</div><b>'+C.full+'</b><div class="mut">de 167</div></div></div>'+
-    (perfil.sobre?'<p style="font-size:14.5px">'+esc(perfil.sobre)+'</p>':'')+(DL?'<div class="qn" style="margin-top:1
+    (perfil.sobre?'<p style="font-size:14.5px">'+esc(perfil.sobre)+'</p>':'')+(DL?'<div class="qn" style="margin-top:10px"><button class="btn" data-pf="card">🪪 Baixar cartão de estudante (.png)</button></div>':'')+'</div>';
+  // editar
+  h+='<div class="card"><h2>🎨 Personalizar</h2><div class="lb">Foto de perfil</div><div class="opt"><label class
